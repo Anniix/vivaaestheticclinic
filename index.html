@@ -2,314 +2,2466 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Viva Aesthetic Clinic | Skin and Hair Care in Mumbai</title>
 <link rel="canonical" href="https://vivaaestheticclinic.com/">
-<meta property="og:title" content="Viva Aesthetic Clinic, Mumbai"><meta property="og:type" content="website"><meta property="og:url" content="https://vivaaestheticclinic.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%23242522'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "Viva Aesthetic Clinic", "url": "https://vivaaestheticclinic.com/", "telephone": "+919324589084", "openingHours": "Mo-Sa 10:30-19:00", "address": ["Panchratna Building, Opera House, Mumbai 400004", "Apna Ghar Building, SBS Road, Colaba, Mumbai 400005"]}</script>
-<!-- At deployment add robots.txt (Allow: / plus Sitemap line) and sitemap.xml -->
-<meta name="description" content="Dermatology, hair transplant and aesthetic care at Opera House and Colaba, Mumbai.">
+<meta property="og:title" content="Viva Aesthetic Clinic, Mumbai">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vivaaestheticclinic.com/">
+<meta name="description" content="Dermatology, hair transplant and aesthetic care at Opera House and Colaba, Mumbai. Trilingual rates, doctor registration and patient rights in English, Hindi and Marathi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%2310362F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Viva Aesthetic Clinic","url":"https://vivaaestheticclinic.com/","telephone":"+919324589084","openingHours":"Mo-Sa 10:30-19:00","address":["Panchratna Building, Opera House, Mumbai 400004","Apna Ghar Building, SBS Road, Colaba, Mumbai 400005"]}</script>
 <style>
-:root{--ease-out:cubic-bezier(.22,1,.36,1);--border-light:rgba(255,255,255,.2)}
+:root{
+  --ivory:#FBFAF6;
+  --beige:#D8E7E0;
+  --charcoal:#10362F;
+  --charcoal-soft:#3F5B55;
+  --champagne:#EDA73C;
+  --champagne-dark:#7A2E3A;
+  --border:rgba(16,54,47,.18);
+  --border-light:rgba(255,255,255,.22);
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --font-serif:'Source Serif 4','Noto Sans Devanagari',Georgia,serif;
+  --font-sans:'Inter','Noto Sans Devanagari',Arial,sans-serif;
+}
+
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:var(--font-sans);background:var(--ivory);color:var(--charcoal);line-height:1.65}
+html{scroll-behavior:smooth;scroll-padding-top:96px;overflow-x:clip}
+body{
+  font-family:var(--font-sans);
+  font-size:1.0625rem;
+  line-height:1.7;
+  background:var(--ivory);
+  color:var(--charcoal);
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-button,input,select{font:inherit;color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
 button{background:none;border:0;cursor:pointer}
 :focus-visible{outline:2px solid var(--champagne);outline-offset:3px}
-.container{max-width:1240px;margin:auto;padding:0 clamp(1.25rem,4vw,3rem)}
-.section{padding:clamp(4rem,8vw,7rem) 0}
-.section--white{background:#fff}
-.section-title{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.1;margin-bottom:1rem}
-.section-lead{max-width:58ch;color:var(--charcoal-soft);margin-bottom:1.5rem}
-h3{font-size:1.8rem;margin-bottom:.5rem}
-.btn{display:inline-block;padding:.8rem 1.6rem;border:1px solid var(--charcoal);cursor:pointer}
-.btn--primary{background:var(--charcoal);color:#fff}
-.btn--gold{background:var(--champagne);border-color:var(--champagne);color:var(--charcoal)}
-header{position:sticky;top:0;z-index:10;background:var(--ivory);border-bottom:1px solid var(--border)}
-header .container{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;min-height:80px}
-.brand{font:400 1.5rem var(--font-serif);white-space:nowrap}
-.nav-links{display:flex;gap:1.5rem;list-style:none}
-.hero{display:grid;grid-template-columns:1fr 1.2fr;min-height:82vh}
-.hero>div:first-child{align-self:center;padding:3rem clamp(1.25rem,5vw,4.5rem)}
-.hero__title{font-size:clamp(2.8rem,5.5vw,5rem);line-height:1.05;margin-bottom:1.25rem}
-.hero__desc{max-width:42ch;margin-bottom:2rem}
-.hero__media img,.photo{width:100%;height:100%;object-fit:cover}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
-.treatments-grid{display:grid}
+
+h1,h2,h3,h4{
+  font-family:var(--font-serif);
+  font-weight:600;
+  letter-spacing:0;
+  line-height:1.15;
+  overflow-wrap:break-word;
+}
+h3{font-size:1.65rem;margin-bottom:.5rem}
+
+.container{max-width:1240px;margin:0 auto;padding:0 clamp(1.1rem,4vw,3rem)}
+.section{padding:clamp(3.25rem,7vw,6rem) 0}
+.section--white{background:var(--beige)}
+.section-title{font-size:clamp(2rem,4.2vw,3.35rem);color:var(--charcoal);margin-bottom:1rem}
+.section-title::after{
+  content:"";
+  display:block;
+  width:96px;
+  height:11px;
+  margin-top:.9rem;
+  border-top:3px solid var(--champagne);
+  border-bottom:1px solid var(--champagne);
+}
+.section-lead{max-width:62ch;color:var(--charcoal-soft);margin-bottom:1.5rem}
 .ul{text-decoration:underline;text-underline-offset:4px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:760px}
-label{display:grid;gap:.3rem}
-input,select{width:100%;padding:.8rem;border:1px solid var(--border);background:#fff}
-footer{background:var(--charcoal);color:#fff;padding:3rem 0}
-@media(max-width:860px){.hero,.two,form{grid-template-columns:1fr}}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.45rem;
+  padding:.75rem 1.5rem;
+  min-height:48px;
+  border:1px solid var(--charcoal);
+  border-radius:0;
+  font-size:.92rem;
+  font-weight:600;
+  line-height:1.2;
+  text-align:center;
+  cursor:pointer;
+  box-shadow:4px 4px 0 var(--champagne);
+  transition:transform .2s var(--ease-out),box-shadow .2s var(--ease-out),background .2s;
+}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--champagne)}
+.btn--primary{background:var(--charcoal);color:#fff}
+.btn--gold{background:var(--champagne);border-color:var(--champagne);color:var(--charcoal);box-shadow:none}
+.btn--gold:hover{background:#f3b554;transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.btn--sm{min-height:40px;padding:.5rem 1rem;font-size:.86rem;box-shadow:2px 2px 0 var(--champagne)}
+
+/* Top announcement strip */
+.strip{
+  background:var(--champagne-dark);
+  color:#FBFAF6;
+  text-align:center;
+  font-size:.82rem;
+  line-height:1.4;
+  padding:.48rem 1rem;
+}
+.strip a{font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* Header */
+header{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:var(--ivory);
+  border-bottom:3px double var(--charcoal);
+  transition:box-shadow .3s ease;
+}
+header.solid{box-shadow:0 6px 24px rgba(16,54,47,.08)}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  min-height:76px;
+}
+.brand{
+  font-family:var(--font-serif);
+  font-size:1.38rem;
+  font-weight:600;
+  line-height:1.15;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+nav[aria-label="Primary"]{display:flex;align-items:center}
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:1.15rem;
+  list-style:none;
+}
+.nav-links a{
+  display:inline-block;
+  font-size:.88rem;
+  font-weight:600;
+  padding:.4rem 0;
+  position:relative;
+  white-space:nowrap;
+  transition:color .2s;
+}
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:-2px;
+  height:2px;
+  background:var(--champagne);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .25s var(--ease-out);
+}
+.nav-links a:hover::after,
+.nav-links a[aria-current="page"]::after{transform:scaleX(1)}
+.nav-links a[aria-current="page"]{color:var(--champagne-dark)}
+
+.nav-mobile-cta{display:none}
+.actions{display:flex;align-items:center;gap:.65rem;flex-shrink:0}
+
+/* Language switcher pill */
+.lang{
+  display:inline-flex;
+  align-items:center;
+  border:2px solid var(--champagne-dark);
+  border-radius:999px;
+  padding:2px;
+  background:#fff;
+  flex-shrink:0;
+}
+.lang button{
+  min-height:34px;
+  padding:0 .62rem;
+  font-size:.8rem;
+  font-weight:600;
+  border-radius:999px;
+  color:var(--charcoal);
+  white-space:nowrap;
+  transition:background .2s,color .2s;
+}
+.lang button[aria-pressed="true"]{
+  background:var(--champagne-dark);
+  color:#fff;
+}
+.actions .book{
+  min-height:42px;
+  padding:.55rem 1.15rem;
+  font-size:.86rem;
+  white-space:nowrap;
+  box-shadow:3px 3px 0 var(--champagne);
+}
+
+/* Hamburger menu button */
+#menu{
+  display:none;
+  width:44px;
+  height:44px;
+  background:var(--charcoal);
+  border-radius:50%;
+  flex:none;
+  place-content:center;
+  gap:5px;
+  padding:0;
+}
+#menu i{
+  display:block;
+  width:19px;
+  height:2px;
+  background:#FBFAF6;
+  transition:transform .28s var(--ease-out),opacity .2s;
+}
+#menu i:nth-child(2){width:13px;background:var(--champagne)}
+#menu[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#menu[aria-expanded="true"] i:nth-child(2){opacity:0}
+#menu[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.menu-backdrop{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(16,54,47,.45);
+  z-index:40;
+}
+.menu-backdrop.open{display:block}
+
+/* Multipage view switching */
+.page{display:none}
+.page.active{display:block;animation:pageIn .38s var(--ease-out) both}
+@keyframes pageIn{
+  from{opacity:0;transform:translateY(14px)}
+  to{opacity:1;transform:none}
+}
+@keyframes rise{
+  from{opacity:0;transform:translateY(24px)}
+  to{opacity:1;transform:none}
+}
+@keyframes curtain{
+  from{clip-path:inset(0 0 0 100%)}
+  to{clip-path:inset(0)}
+}
+
+/* Hero (Home) */
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1.15fr;
+  min-height:82vh;
+  align-items:center;
+  background:var(--charcoal);
+  color:#FBFAF6;
+}
+.hero-content{padding:3.25rem clamp(1.25rem,5vw,4.5rem)}
+.hero-eyebrow{
+  display:inline-block;
+  font-size:.88rem;
+  font-weight:600;
+  color:var(--champagne);
+  letter-spacing:.03em;
+  margin-bottom:.85rem;
+}
+.hero__title{
+  font-size:clamp(2.4rem,5.2vw,4.9rem);
+  line-height:1.06;
+  margin-bottom:1.25rem;
+  color:#FBFAF6;
+  animation:rise .85s .08s var(--ease-out) both;
+}
+.hero__desc{
+  max-width:44ch;
+  margin-bottom:2rem;
+  color:rgba(251,250,246,.9);
+  animation:rise .85s .22s var(--ease-out) both;
+}
+.hero__ctas{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.75rem;
+  margin-bottom:1.6rem;
+  animation:rise .85s .32s var(--ease-out) both;
+}
+.hero .btn{border-color:#FBFAF6;color:#FBFAF6;box-shadow:none}
+.hero .btn--primary{background:var(--champagne);border-color:var(--champagne);color:var(--charcoal)}
+.hero .btn--primary:hover{background:#f3b554}
+.hero-scroll{font-size:.9rem;color:rgba(251,250,246,.82);text-decoration:underline;text-underline-offset:4px}
+.hero__media{
+  justify-self:center;
+  width:min(86%,510px);
+  height:min(70vh,630px);
+  margin:2.5rem auto;
+  border-radius:999px 999px 0 0;
+  outline:1px solid var(--champagne);
+  outline-offset:12px;
+  overflow:hidden;
+  background:#1d4a42;
+  animation:curtain 1.05s var(--ease-out) both;
+}
+.hero__media img{width:100%;height:100%;object-fit:cover;transition:transform .2s linear}
+
+/* Concern matcher */
+#concern{background:var(--champagne-dark);color:#FBFAF6}
+#concern .section-title{color:#FBFAF6}
+#concern .section-lead{color:rgba(251,250,246,.9)}
+.chips{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.75rem 0}
+.chips button{
+  min-height:46px;
+  padding:.55rem 1.25rem;
+  border:1px solid #FBFAF6;
+  border-radius:999px;
+  color:#FBFAF6;
+  font-size:.92rem;
+  font-weight:500;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chips button[aria-pressed="true"]{
+  background:var(--champagne);
+  border-color:var(--champagne);
+  color:var(--charcoal);
+  font-weight:600;
+}
+#match{display:flex;flex-wrap:wrap;gap:1rem}
+#match a{
+  display:block;
+  padding:.95rem 1.5rem;
+  background:#FBFAF6;
+  color:var(--charcoal);
+  font-family:var(--font-serif);
+  font-size:1.35rem;
+  font-weight:600;
+  animation:rise .35s var(--ease-out) both;
+  transition:transform .2s,box-shadow .2s;
+}
+#match a:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--champagne)}
+
+/* Story section */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.stage{
+  position:sticky;
+  top:106px;
+  height:68vh;
+  max-height:600px;
+  overflow:hidden;
+  background:var(--beige);
+  border-radius:999px 999px 0 0;
+}
+.stage img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  transform:scale(1.06);
+  transition:opacity .7s,transform 1.3s var(--ease-out);
+}
+.stage img.on{opacity:1;transform:none}
+.chapter{
+  min-height:54vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  opacity:.35;
+  transition:opacity .45s;
+}
+.chapter.on{opacity:1}
+.chapter h3{font-size:clamp(1.75rem,3vw,2.6rem);margin-bottom:.9rem}
+.story__img{display:none}
+
+/* Where Aesthetics Meet You */
+.meet{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.meet a{
+  display:block;
+  padding:.95rem 0;
+  border-bottom:1px solid var(--border);
+  font-family:var(--font-serif);
+  font-size:clamp(1.5rem,3.2vw,2.5rem);
+  font-weight:600;
+  transition:padding .3s,color .25s;
+}
+.meet a:hover,.meet a:focus-visible{padding-left:1rem;color:var(--champagne-dark)}
+.meet img{width:100%;height:100%;max-height:540px;object-fit:cover;border-radius:4px}
+
+/* Home quick links strip */
+.quick-cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.5rem;
+  margin-top:2rem;
+}
+.q-card{
+  background:#fff;
+  border:1px solid var(--border);
+  padding:1.75rem;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:1rem;
+  box-shadow:4px 4px 0 var(--beige);
+  transition:transform .2s,border-color .2s;
+}
+.q-card:hover{transform:translateY(-3px);border-color:var(--charcoal)}
+.q-card h3{font-size:1.35rem;margin-bottom:.35rem}
+.q-card p{font-size:.94rem;color:var(--charcoal-soft)}
+.q-card a{font-weight:600;font-size:.92rem;color:var(--champagne-dark);text-decoration:underline;text-underline-offset:4px}
+
+/* Two-column layout */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,4rem);align-items:start}
+.two--center{align-items:center}
+.photo{width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:4px}
+
+/* Info cards / compliance box */
+.info-card{
+  background:#fff;
+  border:1px solid var(--border);
+  padding:clamp(1.25rem,3vw,2rem);
+}
+.compliance-banner{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  background:#fff;
+  border:1px solid var(--border);
+  border-left:5px solid var(--champagne-dark);
+  padding:1.15rem 1.35rem;
+  margin-bottom:1.75rem;
+}
+.compliance-banner p{font-size:.93rem;color:var(--charcoal);max-width:68ch}
+.compliance-banner strong{display:block;font-size:.96rem;color:var(--champagne-dark);margin-bottom:.2rem}
+
+/* Sub-navigation tabs (Rights / Billing / Grievance / Policies) */
+.subnav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.6rem;
+  margin-bottom:2rem;
+}
+.subnav a{
+  display:inline-flex;
+  align-items:center;
+  min-height:42px;
+  padding:.45rem 1.1rem;
+  border:1px solid var(--charcoal);
+  border-radius:999px;
+  font-size:.88rem;
+  font-weight:600;
+  background:#fff;
+  transition:background .2s,color .2s;
+}
+.subnav a[aria-current="page"],
+.subnav a:hover{
+  background:var(--charcoal);
+  color:#FBFAF6;
+}
+
+/* Treatments Grid */
+.treatments-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:2.5rem 1.5rem;
+  margin-top:2rem;
+}
+.treatment-card{display:flex;flex-direction:column}
+.treatment-card__img{
+  display:block;
+  aspect-ratio:4/5;
+  overflow:hidden;
+  background:var(--beige);
+  border-radius:999px 999px 0 0;
+}
+.treatment-card__img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .7s var(--ease-out);
+}
+.treatment-card:hover .treatment-card__img img{transform:scale(1.05)}
+.treatment-card__body{
+  text-align:center;
+  padding:1.25rem .35rem .5rem;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.treatment-card__body p{font-size:.95rem;color:var(--charcoal-soft);margin-bottom:.85rem}
+.treatment-card__actions{display:flex;justify-content:center;align-items:center;gap:1.1rem;flex-wrap:wrap}
+.treatment-card__actions button,
+.treatment-card__actions a{
+  font-size:.9rem;
+  font-weight:600;
+  text-decoration:underline;
+  text-underline-offset:4px;
+  min-height:36px;
+  display:inline-flex;
+  align-items:center;
+}
+.treatment-card__actions a{color:var(--champagne-dark)}
+
+/* Forms */
+form.site-form{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1.15rem;
+  max-width:780px;
+}
+form.site-form label{display:grid;gap:.35rem;font-size:.92rem;font-weight:600}
+form.site-form .full{grid-column:1 / -1}
+input,select,textarea{
+  width:100%;
+  min-height:48px;
+  padding:.72rem .9rem;
+  border:1px solid var(--border);
+  border-radius:0;
+  background:#fff;
+  font-size:16px;
+  min-width:0;
+  max-width:100%;
+}
+textarea{min-height:110px;resize:vertical}
+.check{
+  display:flex !important;
+  flex-direction:row;
+  gap:.65rem;
+  align-items:flex-start;
+  font-weight:500 !important;
+}
+.check input{width:20px;height:20px;min-height:0;margin-top:.2rem;flex:none}
+.form-status{margin-top:.75rem;font-size:.92rem;color:var(--champagne-dark);font-weight:600}
+
+/* Tables (Rate List) */
+.tools{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.75rem;
+  align-items:center;
+  margin:1.25rem 0;
+}
+.tools select,.tools input{width:auto;min-width:210px;flex:1 1 200px}
+.table-wrap{overflow-x:auto;margin:1rem 0;background:#fff;border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{
+  text-align:left;
+  padding:.85rem .9rem;
+  border-bottom:1px solid var(--border);
+  vertical-align:top;
+}
+thead th{
+  background:var(--charcoal);
+  color:#FBFAF6;
+  font-weight:600;
+  font-size:.88rem;
+  white-space:nowrap;
+}
+tbody tr:nth-child(even){background:rgba(216,231,224,.28)}
+.rate-note{font-size:.88rem;color:var(--charcoal-soft);margin-top:.75rem}
+.badge{
+  display:inline-block;
+  font-size:.76rem;
+  font-weight:600;
+  padding:.18rem .55rem;
+  background:var(--beige);
+  color:var(--charcoal);
+  border-radius:999px;
+  margin-bottom:.25rem;
+}
+
+/* Lists & Definition lists */
+dl{margin-bottom:1.25rem}
+dt{font-weight:600;margin-top:.75rem;color:var(--charcoal)}
+dd{color:var(--charcoal-soft);padding-bottom:.45rem;border-bottom:1px dashed var(--border)}
+ul.clean-list,ol.clean-list{padding-left:1.35rem;margin-bottom:1.5rem}
+ul.clean-list li,ol.clean-list li{padding:.42rem 0}
+
+/* Accordions (Policies) */
+details{background:#fff;border:1px solid var(--border);margin-bottom:.75rem}
+summary{
+  cursor:pointer;
+  font-family:var(--font-serif);
+  font-size:1.25rem;
+  font-weight:600;
+  padding:1rem 1.25rem;
+  list-style-position:inside;
+}
+details p{padding:0 1.25rem 1.15rem;color:var(--charcoal-soft);font-size:.96rem}
+
+/* Maps */
+iframe{width:100%;height:260px;border:1px solid var(--border);margin:.75rem 0;background:var(--beige)}
+
+/* Modal dialog */
+dialog{
+  margin:auto;
+  max-width:540px;
+  width:calc(100% - 2rem);
+  padding:2rem;
+  border:2px solid var(--charcoal);
+  background:var(--ivory);
+  color:var(--charcoal);
+  box-shadow:8px 8px 0 var(--champagne);
+}
+dialog::backdrop{background:rgba(16,54,47,.65)}
+dialog[open]{animation:rise .28s var(--ease-out)}
+dialog h3{margin-bottom:.65rem}
+dialog p{margin-bottom:.85rem;color:var(--charcoal-soft);font-size:.96rem}
+.dlg-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+
+/* Footer */
+footer{
+  background:var(--charcoal);
+  color:#fff;
+  padding:0 0 2rem;
+  border-top:6px solid var(--champagne);
+}
+.f-cta{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+  padding:2.4rem 0;
+  border-bottom:3px double rgba(255,255,255,.25);
+  font-family:var(--font-serif);
+  font-size:clamp(1.4rem,2.6vw,1.9rem);
+  font-weight:600;
+}
+.f-grid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1.25fr;
+  gap:2.5rem;
+  padding:2.75rem 0;
+}
+.f-brand{font-family:var(--font-serif);font-size:2.35rem;font-weight:600;line-height:1.05;margin-bottom:.9rem}
+.f-brand span{display:block;font-family:var(--font-sans);font-size:.95rem;font-weight:500;color:var(--champagne);margin-top:.2rem}
+footer h2{font-family:var(--font-serif);font-size:1.3rem;font-weight:600;color:var(--champagne);margin:0 0 .75rem}
+footer h2~h2{margin-top:1.4rem}
+footer ul{list-style:none;padding:0}
+footer li a{display:block;padding:.35rem 0;font-size:.94rem}
+footer p{margin-bottom:.75rem;font-size:.94rem}
+footer a:hover{color:var(--champagne)}
+.f-soc,.f-end{display:flex;flex-wrap:wrap;gap:.6rem}
+.f-soc a{border:1px solid rgba(255,255,255,.35);padding:.45rem .95rem;border-radius:999px;font-size:.86rem}
+.f-end{gap:1.25rem;padding:1.25rem 0;border-top:1px solid rgba(255,255,255,.2);font-size:.92rem}
+.f-note{font-size:.88rem;opacity:.88;margin:0}
+
+/* Fixed Mobile Bottom Bar */
+.bar{display:none}
+
+/* Print-only official header */
+.print-header{display:none}
+
+/* Responsive Breakpoints */
+@media(max-width:1180px){
+  .nav-links{display:none}
+  .actions .book{display:none}
+  #menu{display:grid}
+  .nav-links.open{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    width:100%;
+    max-height:calc(100svh - 72px);
+    overflow-y:auto;
+    background:var(--charcoal);
+    color:#FBFAF6;
+    padding:.75rem 1.25rem 1.5rem;
+    border-bottom:4px solid var(--champagne);
+    box-shadow:0 18px 36px rgba(0,0,0,.22);
+    z-index:60;
+    animation:rise .24s var(--ease-out);
+  }
+  .nav-links.open a{
+    display:block;
+    font-family:var(--font-serif);
+    font-size:1.35rem;
+    font-weight:600;
+    padding:.85rem 0;
+    border-bottom:1px solid rgba(255,255,255,.16);
+    color:#FBFAF6;
+  }
+  .nav-links.open a::after{display:none}
+  .nav-links.open a[aria-current="page"]{color:var(--champagne)}
+  .nav-links.open .nav-mobile-cta{
+    display:block;
+    border-bottom:0;
+    padding-top:1rem;
+  }
+  .nav-links.open .nav-mobile-cta a{
+    font-family:var(--font-sans);
+    font-size:.95rem;
+    text-align:center;
+    background:var(--champagne);
+    color:var(--charcoal);
+    border:0;
+    padding:.85rem 1rem;
+  }
+}
+
+@media(max-width:1024px){
+  .treatments-grid{grid-template-columns:1fr 1fr}
+  .quick-cards{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:860px){
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  .strip{font-size:.74rem;padding:.42rem .75rem}
+  .header-inner{min-height:64px;gap:.5rem}
+  .brand{font-size:1.05rem;white-space:normal;line-height:1.12;max-width:155px}
+  .actions{gap:.38rem}
+  .lang button{min-height:32px;padding:0 .48rem;font-size:.74rem}
+  #menu{width:40px;height:40px}
+
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero__media{
+    order:-1;
+    width:calc(100% - 2rem);
+    height:auto;
+    max-height:52svh;
+    margin:1.25rem auto 0;
+    border-radius:10px;
+    outline:0;
+    background:none;
+    animation:none;
+  }
+  .hero__media img{height:auto;max-height:52svh;width:100%;object-fit:cover;transform:none !important}
+  .hero-content{padding:1.75rem 1.2rem 2.75rem}
+  .hero__title{font-size:2.15rem}
+  .hero__ctas .btn{flex:1 1 auto;min-width:140px}
+
+  .story{display:block}
+  .stage{display:none}
+  .chapter{min-height:0;opacity:1;padding:1.25rem 0}
+  .story__img{display:block;width:100%;height:auto;max-height:320px;object-fit:cover;border-radius:8px;margin-bottom:1rem}
+
+  .meet,.two,form.site-form,.quick-cards,.treatments-grid,.f-grid{grid-template-columns:1fr}
+  .meet{gap:2rem}
+  .meet img,.photo{max-height:none;height:auto;border-radius:8px}
+
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.4rem;-webkit-overflow-scrolling:touch}
+  .chips button{white-space:nowrap;flex:none}
+  .subnav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.35rem;-webkit-overflow-scrolling:touch}
+  .subnav a{white-space:nowrap;flex:none}
+
+  .tools>*{width:100%;min-width:0}
+  .table-wrap{border:0;background:transparent}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tbody tr{
+    background:#fff !important;
+    border:1px solid var(--border);
+    border-top:3px solid var(--charcoal);
+    margin-bottom:1rem;
+    padding:.35rem .85rem;
+  }
+  td{
+    padding:.55rem 0;
+    border-bottom:1px dashed var(--border);
+    display:grid;
+    grid-template-columns:118px 1fr;
+    gap:.5rem;
+    font-size:.92rem;
+  }
+  td:last-child{border-bottom:0}
+  td::before{
+    content:attr(data-l);
+    font-weight:700;
+    color:var(--charcoal);
+  }
+  td.empty-row{display:block;text-align:center;padding:1.25rem .5rem}
+  td.empty-row::before{content:none}
+
+  .f-cta .btn{width:100%}
+
+  .bar{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    z-index:45;
+    background:var(--ivory);
+    border-top:2px solid var(--charcoal);
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  .bar a{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:2px;
+    padding:.6rem .25rem;
+    font-size:.73rem;
+    font-weight:600;
+    color:var(--charcoal);
+    min-height:58px;
+    border-right:1px solid var(--border);
+  }
+  .bar a:last-child{background:var(--champagne);color:var(--charcoal);border-right:0}
+  .bar a[aria-current="page"]:not(:last-child){background:var(--beige);color:var(--champagne-dark)}
+  .bar svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+}
+
+@media(max-width:390px){
+  .brand{font-size:.94rem;max-width:128px}
+  .lang button{padding:0 .38rem;font-size:.7rem}
+  #menu{width:38px;height:38px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+
+/* Clean print output for Rates & Patient Rights */
+@media print{
+  body{padding:0;background:#fff;color:#000}
+  .strip,header,footer,.bar,.tools,.print,.subnav,.compliance-banner .lang,dialog,.menu-backdrop{display:none !important}
+  .print-header{
+    display:block;
+    border-bottom:2px solid #10362F;
+    padding-bottom:10px;
+    margin-bottom:18px;
+  }
+  .page{display:none !important}
+  body[data-p="rates"] #page-rates,
+  body[data-p="rights"] #page-rights{display:block !important}
+  .section{padding:0}
+  .section--white{background:#fff}
+  .table-wrap{border:0;overflow:visible}
+  thead{display:table-header-group}
+  tr{display:table-row;border:0}
+  th,td{display:table-cell;border:1px solid #bbb;padding:8px;color:#000;background:#fff !important}
+  td::before{content:none !important}
+}
 </style>
 </head>
 <body>
-<div class="strip">Monday – Saturday, 10:30 AM – 7:00 PM · <a href="tel:+919324589084">+91 93245 89084</a></div>
-<header><div class="container"><a class="brand" href="#home">Viva Aesthetic Clinic</a>
-<nav aria-label="Primary"><ul class="nav-links"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#treatments">Treatments</a></li><li><a href="#doctor">Doctor</a></li><li><a href="#rates">Rate List</a></li><li><a href="#rights">Patient Rights</a></li><li><a href="#contact">Contact</a></li></ul></nav><div class="actions"><span class="lang"><button data-l="2">मराठी</button><button data-l="1">हिन्दी</button><button data-l="0" aria-pressed="true">EN</button></span><a class="btn btn--primary book" href="#appointment">Book Appointment</a><button id="menu" aria-expanded="false" aria-label="Menu"><i></i><i></i><i></i></button></div></div></header>
-<main>
-<section class="hero" id="home"><div><p>Opera House and Colaba, Mumbai</p><h1 class="hero__title">Where skin science meets aesthetic care.</h1><p class="hero__desc">Skin, hair and aesthetic treatments guided by a dermatologist, at Opera House and Colaba.</p><a class="btn btn--primary" href="#appointment">Book a Consultation</a> <a class="btn" href="#treatments">Explore Treatments</a><p><a href="#about">Scroll to discover</a></p></div><div class="hero__media"><img src="https://vivaaestheticclinic.com/wp-content/uploads/2026/04/Viva-Slider-1.webp" alt="Viva Aesthetic Clinic"></div></section>
-<section class="section" id="about"><div class="container"><h2 class="section-title">Care that begins by listening</h2><p class="section-lead">Viva brings dermatology, cosmetology, hair restoration and aesthetic care together in two South Mumbai clinics.</p></div></section>
-<section class="section" id="treatments"><div class="container"><h2 class="section-title">Treatments</h2><p class="section-lead">Suitability and results vary. Every treatment starts with an in-person consultation.</p><div class="treatments-grid"><article class="treatment-card"><div class="treatment-card__body"><h3>Hair transplant</h3><p>Surgical restoration planned around your donor area and pattern of hair loss.</p></div></article><article class="treatment-card"><div class="treatment-card__body"><h3>PRP hair treatment</h3><p>Platelet-rich plasma prepared from your own blood, after scalp evaluation.</p></div></article><article class="treatment-card"><div class="treatment-card__body"><h3>Botox and fillers</h3><p>Injectable treatments assessed for balance and suitability.</p></div></article><article class="treatment-card"><div class="treatment-card__body"><h3>HIFU</h3><p>Focused ultrasound for non-surgical skin tightening.</p></div></article><article class="treatment-card"><div class="treatment-card__body"><h3>Laser skin treatments</h3><p>Care for pigmentation and texture under medical supervision.</p></div></article><article class="treatment-card"><div class="treatment-card__body"><h3>Laser hair removal</h3><p>Sessions planned around your skin type and hair growth cycle.</p></div></article><article class="treatment-card"><div class="treatment-card__body"><h3>Dermatology</h3><p>Diagnosis and care for skin, scalp, nail and hair conditions.</p></div></article><article class="treatment-card"><div class="treatment-card__body"><h3>Skin Treatments</h3><p>Peels, hydration and planned skin maintenance.</p></div></article><article class="treatment-card"><div class="treatment-card__body"><h3>Viva Signature</h3><p>Combined skin and hair protocols chosen after evaluation.</p></div></article></div></div></section>
-<section class="section section--white" id="doctor"><div class="container two"><img class="photo" src="https://vivaaestheticclinic.com/wp-content/uploads/2026/04/Dr.-Deepam-Shah-1.webp" alt="Dr. Deepam Shah" loading="lazy"><div><h2 class="section-title">Dr. Deepam Shah</h2><p class="section-lead">MD, DNB, FAM. Dermatologist, cosmetologist and hair transplant surgeon, and founder of Viva, with over 12 years of experience.</p><a class="btn btn--primary" href="#appointment">Book a consultation</a></div></div></section>
-<section class="section" id="appointment"><div class="container"><h2 class="section-title">Book an appointment</h2><p class="section-lead">This opens WhatsApp with your request filled in. Send it there to reach the clinic. Please leave out medical history.</p>
-<form id="book"><label>Mobile number<input name="m" type="tel" pattern="[0-9+ ]{10,15}" required></label><label>Email (optional)<input name="e" type="email"></label><label>Preferred time<input name="h" type="time" min="10:30" max="19:00" required></label><label>Your name<input name="n" required></label><label>Clinic<select name="c"><option>Opera House</option><option>Colaba</option></select></label><label>Treatment<select name="t"><option>Hair transplant</option><option>PRP hair treatment</option><option>Botox and fillers</option><option>HIFU</option><option>Laser skin treatments</option><option>Laser hair removal</option><option>Dermatology</option><option>Viva Signature</option></select></label><label>Preferred date<input type="date" name="d" required></label><label class="check"><input type="checkbox" required><span>I consent to being contacted about this appointment.</span></label><div><button class="btn btn--primary">Continue on WhatsApp</button></div></form></div></section>
-<section class="section section--white" id="rates"><div class="container"><h2 class="section-title">Rate List & Charges</h2><p>Please confirm the applicable charges with the clinic before your appointment.</p><div class="tools"><select id="cat" aria-label="Category"><option value="">All categories</option><option>Consultation</option><option>Procedures</option><option>Investigations</option><option>Facilities</option></select><input id="q" type="search" placeholder="Search" aria-label="Search rates"><button class="btn print" data-p="rates">Download PDF</button></div><table><thead><tr><th>Service</th><th>Description</th><th>Rate</th><th>Unit</th><th>Included</th><th>Excluded</th></tr></thead><tbody></tbody></table><p>Last updated: awaiting clinic verification. Revision history: draft 1, no rates published.</p></div></section>
-<section class="section " id="practitioners"><div class="container"><h2 class="section-title">Practitioners & Registration</h2><div class="two"><div><h3>Dr. Deepam Shah</h3><dl><dt>Qualifications</dt><dd>MD, DNB, FAM</dd><dt>Speciality</dt><dd>Dermatologist, Cosmetologist & Hair Transplant Surgeon</dd><dt>Registration number</dt><dd>To be confirmed by clinic</dd><dt>Medical council</dt><dd>To be confirmed by clinic</dd><dt>Consultation hours</dt><dd>Monday – Saturday, 10:30 AM – 7:00 PM, by appointment</dd></dl></div><div><h3>Clinic registration</h3><dl><dt>Registered name</dt><dd>To be confirmed by clinic</dd><dt>Certificate number</dt><dd>To be confirmed by clinic</dd><dt>Issuing authority</dt><dd>To be confirmed by clinic</dd><dt>Validity</dt><dd>To be confirmed by clinic</dd><dt>Certificate copy</dt><dd>To be confirmed by clinic</dd></dl></div></div></div></section>
-<section class="section section--white" id="rights"><div class="container"><h2 class="section-title">Patient Rights</h2><p>Subject headings only. The final statutory text must be verified before publication.</p><ol id="rl"></ol><button class="btn print" data-p="rights">Print</button></div></section>
-<section class="section " id="billing"><div class="container"><h2 class="section-title">Billing & Emergency</h2><div class="two"><ul><li>Itemised bills, with a detailed breakup on request.</li><li>Estimates are discussed before elective treatment.</li><li>Additional charges are disclosed and need your consent.</li><li>Payment methods, insurance/TPA and government schemes: to be confirmed by clinic.</li></ul><div><p>This clinic does not offer 24-hour emergency care. In an emergency, go to the nearest hospital.</p><p>Referral process and first-aid facilities: to be confirmed by clinic.</p><a class="btn" href="tel:+919324589084">Call the clinic</a></div></div></div></section>
-<section class="section section--white" id="grievance"><div class="container"><h2 class="section-title">Grievance & Complaints</h2><dl><dt>Complaint officer</dt><dd>To be confirmed by clinic</dd><dt>Designation</dt><dd>To be confirmed by clinic</dd><dt>Contact number</dt><dd>To be confirmed by clinic</dd><dt>Official email</dt><dd>To be confirmed by clinic</dd><dt>Response timeline</dt><dd>To be confirmed by clinic</dd></dl><form id="gf"><label>Name<input required></label><label>Contact number<input type="tel" pattern="[0-9+ ]{8,15}" required></label><label>Email (optional)<input type="email"></label><label>Category<select required><option value="">Select</option><option>Billing</option><option>Service</option><option>Records</option><option>Other</option></select></label><label>Message<textarea required></textarea></label><label class="check"><input type="checkbox" required><span>I consent to these details being used to resolve my complaint.</span></label><div><button class="btn btn--primary">Submit demo complaint</button><p role="status" id="gs"></p></div></form></div></section>
-<section class="section " id="legal"><div class="container"><h2 class="section-title">Policies</h2><details><summary>Privacy Policy</summary><p>Draft for legal review. The forms collect only what is needed to respond to you. Appointment details are sent only when you send the WhatsApp message.</p></details><details><summary>Terms & Conditions</summary><p>Draft for legal review. Content is general information and may change.</p></details><details><summary>Medical Disclaimer</summary><p>This website is not medical advice. Results vary and no outcome is guaranteed.</p></details><details><summary>Patient Data Handling</summary><p>Draft. Storage, access and retention periods are to be confirmed by the clinic.</p></details><details><summary>Cookies</summary><p>This page sets no cookies of its own. Embedded Google Maps and fonts are third-party services.</p></details></div></section>
-<section class="section section--white" id="contact"><div class="container"><h2 class="section-title">Visit us</h2><p class="section-lead">Monday to Saturday, 10:30 AM to 7:00 PM. In a medical emergency, go to the nearest hospital.</p><div class="two"><div><h3>Opera House</h3><iframe title="Map of Opera House" loading="lazy" src="https://maps.google.com/maps?q=Panchratna+Building+Opera+House+Mumbai&output=embed"></iframe><p>25A, 27B, 27C Ground Floor, Panchratna Building, Next to Roxy Theatre, Opera House, Mumbai 400004</p><p><a class="ul" href="https://maps.app.goo.gl/GDL6dfNWfUfoKi3w8" target="_blank" rel="noopener">Get directions</a></p></div><div><h3>Colaba</h3><iframe title="Map of Colaba" loading="lazy" src="https://maps.google.com/maps?q=Apna+Ghar+Building+SBS+Road+Colaba+Mumbai&output=embed"></iframe><p>Shop No-4, Apna Ghar Building, Bella Court Society, SBS Road, Colaba, Mumbai 400005</p><p><a class="ul" href="https://maps.app.goo.gl/YExszU9emMUX84aC8" target="_blank" rel="noopener">Get directions</a></p></div></div></div></section>
-</main>
-<footer><div class="container">
-<div class="f-cta"><p>Skin or hair concern? Start with a consultation.</p><a class="btn btn--gold" href="#home">Book Appointment</a></div>
-<div class="f-grid">
-<div><p class="f-brand">Viva<span>Aesthetic Clinic</span></p><p>Dr. Deepam Shah is a dermatologist, cosmetologist and hair transplant surgeon practising in South Mumbai, offering skin, hair and aesthetic care.</p><div class="f-soc"><a href="#home">Facebook</a><a href="#home">Instagram</a><a href="#home">YouTube</a></div></div>
-<div><h2>Quick Links</h2><ul><li><a href="#home">Hair Transplant</a></li><li><a href="#home">Skin Treatment</a></li><li><a href="#home">NRI Hair Transplant</a></li><li><a href="#home">Laser Hair Removal</a></li><li><a href="#home">PRP Hair Treatment</a></li><li><a href="#home">Skin Specialist in Mumbai</a></li><li><a href="#home">Sitemap</a></li></ul></div>
-<div><h2>Working Hours</h2><p>Monday – Saturday<br>10:30 AM – 7:00 PM</p><h2>Phone Number</h2><p><a href="#home">+91 93245 89084</a><br><a href="#home">022 3573 1556</a></p><a href="#home">WhatsApp the clinic</a></div>
-<div><h2>Address</h2><p><a href="#home">25A, 27B, 27C Ground Floor, Panchratna Building, Next to Roxy Theatre, Opera House, Mumbai – 400004</a></p><p><a href="#home">Shop No-4, Apna Ghar Building, Bella Court Society, SBS Road, Colaba, Mumbai – 400005</a></p></div>
+
+<div class="strip">
+  <span data-i18n="strip_hours">Monday – Saturday, 10:30 AM – 7:00 PM</span> ·
+  <a href="tel:+919324589084">+91 93245 89084</a>
 </div>
-<div class="f-end"><a href="#home">Rate List</a><a href="#home">Patient Rights</a><a href="#home">Grievance</a><a href="#home">Privacy, Terms and Disclaimer</a></div>
-<p class="f-note">© 2026 Viva Aesthetic Clinic. All rights reserved.</p>
-</div></footer>
-<script>
-document.getElementById("book").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
-location.href="https://wa.me/919324589084?text="+encodeURIComponent(`Appointment request\nName: ${f.get("n")}\nClinic: ${f.get("c")}\nTreatment: ${f.get("t")}\nDate: ${f.get("d")}\nTime: ${f.get("h")}\nMobile: ${f.get("m")}\nEmail: ${f.get("e")}`)};
-</script>
-<!-- VIVA UPGRADE: paste this whole file just above </body> in your page -->
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--ivory:#F3F6F5;--beige:#E2EAE8;--charcoal:#10292F;--charcoal-soft:#46595E;--champagne:#C3A06B;--champagne-dark:#7D6033;--border:rgba(16,41,47,.14);--font-serif:'Newsreader','Noto Sans Devanagari',Georgia,serif;--font-sans:'Manrope','Noto Sans Devanagari',sans-serif}
-html,body{overflow-x:clip}
-h1,h2,h3,h4{font-weight:300;letter-spacing:-.022em}
-.eyebrow,.treatment-card__img{display:none}
-.btn,.nav-links a,.filter-pill,.link-underline,.form-group label,.rate-table th,.meta-table td:first-child,.site-footer h4,.mobile-bottom-nav a{text-transform:none;letter-spacing:0}
-.btn,.nav-links a{font-size:.9rem;font-weight:600}
-.btn{border-radius:40px}
-.reveal{opacity:1;transform:none}
-.hero__title{animation:rise 1.1s .15s var(--ease-out) both}
-.hero__desc,.hero__ctas{animation:rise 1s .45s var(--ease-out) both}
-.hero__media{animation:curtain 1.4s var(--ease-out) both}
-@keyframes rise{from{opacity:0;transform:translateY(30px)}}
-@keyframes curtain{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
-.treatments-grid{grid-template-columns:1fr 1fr;gap:0 3rem}
-.treatment-card{background:none;border:0;border-top:1px solid var(--border)}
-.treatment-card__body{padding:1.75rem 0}
-.treatment-card__actions{border:0;justify-content:flex-start;gap:1.5rem}
-.story,.meet{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
-.stage{position:sticky;top:110px;align-self:start;height:70vh;overflow:hidden;background:var(--beige);border-radius:200px 200px 4px 4px}
-.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .8s,transform 1.6s var(--ease-out)}
-.stage img.on{opacity:1;transform:none}
-.chapter{min-height:60vh;display:flex;flex-direction:column;justify-content:center;opacity:.3;transition:opacity .5s}
-.chapter.on{opacity:1}
-.chapter h3{font-size:clamp(1.8rem,3.2vw,2.8rem);margin-bottom:1rem}
-.results{background:var(--charcoal);color:var(--ivory)}
-.results .section-title{color:var(--ivory)}
-.months{display:flex;flex-wrap:wrap;margin:2rem 0}
-.months button{flex:1;padding:1rem .5rem;font:300 1.3rem var(--font-serif);border-bottom:3px solid var(--border-light)}
-.months button[aria-pressed=true]{border-color:var(--champagne)}
-.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;max-width:1000px;margin-bottom:1.5rem}
-.cases figure{animation:rise .6s var(--ease-out) both}
-.cases img{width:100%;aspect-ratio:293/300;object-fit:cover}
-.meet a{display:block;padding:1rem 0;border-bottom:1px solid var(--border);font:300 clamp(1.8rem,4vw,3rem) var(--font-serif);transition:padding .4s,color .3s}
-.meet a:hover,.meet a:focus-visible{padding-left:1.25rem;color:var(--champagne-dark)}
-.meet img{width:100%;height:100%;max-height:560px;object-fit:cover}
-@media(max-width:1240px){.nav-links,.header-cta-desktop{display:none}.mobile-toggle{display:inline-flex}}
-@media(max-width:860px){.story{display:block}.stage{top:84px;height:36vh;z-index:2;border-radius:4px}.meet,.treatments-grid{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style>
-<script>
-(()=>{
-const S="https://vivaaestheticclinic.com/",U=S+"wp-content/uploads/";
-const chapters=[
-["It starts with a question.","Why is my hair thinning? Why won’t these marks fade? You don’t need to know the name of a treatment. Bring the worry. That is enough to begin.","2026/04/Viva-Slider-1.webp"],
-["Then someone looks closely.","Dr. Deepam Shah, dermatologist and hair transplant surgeon, founded Viva. A first visit looks at your skin or scalp, your medical history and what you hope will change.","2026/04/Dr.-Deepam-Shah-1.webp"],
-["You see the plan before you decide.","Options, costs and timelines are discussed first. For a transplant, that includes checking the donor area and estimating grafts. Not everyone is a candidate.","2026/04/Dr-Deepam-Shah-Dermatologist.webp"],
-["Change arrives gradually.","FUE moves healthy follicles from the back or sides of the scalp to thinning areas. Growth takes months, so follow-up is part of the story.","2026/04/get-glorious-hair-with-viva.webp"]];
-const story=`<section class="section section--white" id="story"><div class="container story"><div class="stage">${chapters.map((c,i)=>`<img class="${i?"":"on"}" src="${U+c[2]}" alt="">`).join("")}</div><div>${chapters.map(c=>`<article class="chapter"><h3>${c[0]}</h3><p>${c[1]}</p></article>`).join("")}</div></div></section>`;
-const results=`<section class="section results" id="results"><div class="container"><h2 class="section-title">Hair Transplant Before / After</h2><p>Choose how many months after surgery you want to see.</p><div class="months"></div><div class="cases" aria-live="polite"></div><p style="margin-bottom:1.5rem">Each photo is a different patient, not one person over time. Results vary.</p><a class="btn btn--gold" href="${S}stunning-patient-results/" target="_blank" rel="noopener">View all results</a></div></section>`;
-const links=[["Pigmentation","pigmentation"],["Anti ageing","anti-ageing-treatments-in-mumbai"],["Injectables","injectables"],["Skin tightening","skin-tightening"],["Skin glow","skin-glow"]];
-const meet=`<section class="section section--white" id="aesthetics"><div class="container meet"><div><h2 class="section-title">Where Aesthetics Meet You</h2><p class="section-lead">Advanced skin and hair treatments, chosen around you and your concern.</p>${links.map(l=>`<a href="${S+l[1]}/" target="_blank" rel="noopener">${l[0]}</a>`).join("")}</div><img src="${U}2026/04/slider-5.webp" alt="Aesthetic care at Viva" loading="lazy"></div></section>`;
-document.getElementById("about").insertAdjacentHTML("beforebegin",story);
-document.getElementById("doctor").insertAdjacentHTML("beforebegin",(window.SHOW_RESULTS?results:"")+meet);
-document.getElementById("hair-restoration")?.remove();
-if(window.SHOW_RESULTS)document.querySelectorAll('.nav-links a[href="#treatments"],.mobile-drawer__nav a[href="#treatments"]').forEach(a=>a.parentElement.insertAdjacentHTML("afterend",'<li><a href="#results">Before / After</a></li>'));
-document.querySelectorAll('.mobile-drawer__nav a[href="#results"]').forEach(a=>a.onclick=()=>document.getElementById("mobileCloseBtn").click());
 
-const ch=[...document.querySelectorAll(".chapter")],pics=document.querySelectorAll(".stage img");
-const on=n=>[ch,pics].forEach(list=>list.forEach((el,i)=>el.classList.toggle("on",i===n)));
-on(0);
-const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&on(ch.indexOf(e.target))),{rootMargin:"-55% 0px -35% 0px"});
-ch.forEach(c=>io.observe(c));
+<header id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#home" data-route="home" data-i18n="brand">Viva Aesthetic Clinic</a>
 
-if(window.SHOW_RESULTS){
-const data={6:["hair-transplant-3","Hair-transplant-7","Hair-transplant-20"],7:["Hair-transplant-21","Hair-transplant-24"],8:["Hair-transplant-6"],9:["hair-transplant-1"],10:["hair-transplant-4","dhruvin-vora-hair-transplant"]};
-const bar=document.querySelector(".months"),box=document.querySelector(".cases");
-const show=m=>{
-box.innerHTML=data[m].map(f=>`<figure><img src="${U}2022/01/${f}-293x300.webp" alt="Hair transplant before and after, ${m} month result"><figcaption>${m} month result</figcaption></figure>`).join("");
-bar.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==m));
-};
-bar.innerHTML=Object.keys(data).map(m=>`<button type="button" data-m="${m}">${m} months</button>`).join("");
-bar.onclick=e=>{const b=e.target.closest("button");if(b)show(b.dataset.m)};
-show(6);
-}
+    <nav aria-label="Primary" data-i18n-aria="nav_aria">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-route="home" data-i18n="nav_home">Home</a></li>
+        <li><a href="#about" data-route="about" data-i18n="nav_about">About</a></li>
+        <li><a href="#treatments" data-route="treatments" data-i18n="nav_treatments">Treatments</a></li>
+        <li><a href="#doctor" data-route="doctor" data-i18n="nav_doctor">Doctor</a></li>
+        <li><a href="#rates" data-route="rates" data-i18n="nav_rates">Rate List</a></li>
+        <li><a href="#rights" data-route="rights" data-i18n="nav_rights">Patient Rights</a></li>
+        <li><a href="#contact" data-route="contact" data-i18n="nav_contact">Contact</a></li>
+        <li class="nav-mobile-cta"><a href="#appointment" data-route="appointment" data-i18n="book_cta">Book Appointment</a></li>
+      </ul>
+    </nav>
+
+    <div class="actions">
+      <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang_aria">
+        <button type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+        <button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      </div>
+      <a class="btn btn--primary book" href="#appointment" data-route="appointment" data-i18n="book_cta">Book Appointment</a>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="navLinks" aria-label="Menu" data-i18n-aria="menu_aria"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-backdrop" id="menuBackdrop"></div>
+
+<div class="print-header">
+  <strong data-i18n="brand">Viva Aesthetic Clinic</strong> — <span data-i18n="compliance_title">Maharashtra Clinical Establishments Compliance (Marathi · Hindi · English)</span>
+  <div style="font-size:.85rem;margin-top:4px" data-i18n="strip_hours">Monday – Saturday, 10:30 AM – 7:00 PM</div>
+</div>
+
+<main id="appMain">
+
+  <!-- PAGE 1: HOME -->
+  <div class="page active" id="page-home" data-page="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-i18n="hero_loc">Opera House and Colaba, Mumbai</p>
+        <h1 class="hero__title" data-i18n="hero_title">Where skin science meets aesthetic care.</h1>
+        <p class="hero__desc" data-i18n="hero_desc">Skin, hair and aesthetic treatments guided by a dermatologist, at Opera House and Colaba.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="#appointment" data-route="appointment" data-i18n="hero_btn1">Book a Consultation</a>
+          <a class="btn" href="#treatments" data-route="treatments" data-i18n="hero_btn2">Explore Treatments</a>
+        </div>
+        <p><a class="hero-scroll" href="#concern-sec" data-scroll="concern-sec" data-i18n="hero_scroll">Scroll to discover</a></p>
+      </div>
+      <div class="hero__media">
+        <img src="https://vivaaestheticclinic.com/wp-content/uploads/2026/04/Viva-Slider-1.webp" alt="Viva Aesthetic Clinic" data-i18n-alt="brand">
+      </div>
+    </section>
+
+    <section class="section" id="concern-sec">
+      <div class="container">
+        <h2 class="section-title" data-i18n="concern_title">What brings you in?</h2>
+        <p class="section-lead" data-i18n="concern_desc">Pick a concern to see related treatments. This is a guide to the page, not a diagnosis.</p>
+        <div class="chips" id="concernChips"></div>
+        <div id="match" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="story-sec">
+      <div class="container story">
+        <div class="stage" id="storyStage"></div>
+        <div id="storyChapters"></div>
+      </div>
+    </section>
+
+    <section class="section" id="aesthetics-sec">
+      <div class="container meet">
+        <div>
+          <h2 class="section-title" data-i18n="aesthetics_title">Where Aesthetics Meet You</h2>
+          <p class="section-lead" data-i18n="aesthetics_desc">Advanced skin and hair treatments, chosen around you and your concern.</p>
+          <div id="aestheticsLinks"></div>
+        </div>
+        <img src="https://vivaaestheticclinic.com/wp-content/uploads/2026/04/slider-5.webp" alt="Aesthetic care at Viva" loading="lazy" data-i18n-alt="aesthetics_title">
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <h2 class="section-title" data-i18n="compliance_title">Patient Transparency & Information</h2>
+        <p class="section-lead" data-i18n="compliance_desc">In accordance with Maharashtra Clinical Establishments transparency guidelines, rate lists, practitioner credentials and patient rights are available in Marathi, Hindi and English.</p>
+        <div class="quick-cards">
+          <article class="q-card">
+            <div>
+              <h3 data-i18n="nav_rates">Rate List</h3>
+              <p data-i18n="rates_intro">Please confirm the applicable charges with the clinic before your appointment.</p>
+            </div>
+            <a href="#rates" data-route="rates" data-i18n="view_rates">View Rate List</a>
+          </article>
+          <article class="q-card">
+            <div>
+              <h3 data-i18n="prac_title">Practitioners & Registration</h3>
+              <p data-i18n="doctor_short">Dr. Deepam Shah — MD, DNB, FAM. Dermatologist, cosmetologist and hair transplant surgeon.</p>
+            </div>
+            <a href="#doctor" data-route="doctor" data-i18n="view_doctor">View Doctor Details</a>
+          </article>
+          <article class="q-card">
+            <div>
+              <h3 data-i18n="nav_rights">Patient Rights</h3>
+              <p data-i18n="rights_short">Read patient rights, billing disclosures, emergency notices and grievance redressal details.</p>
+            </div>
+            <a href="#rights" data-route="rights" data-i18n="view_rights">View Patient Rights</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 2: ABOUT -->
+  <div class="page" id="page-about" data-page="about">
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title" data-i18n="about_title">Care that begins by listening</h1>
+        <p class="section-lead" data-i18n="about_desc">Viva brings dermatology, cosmetology, hair restoration and aesthetic care together in two South Mumbai clinics.</p>
+        <div class="quick-cards">
+          <article class="q-card">
+            <div>
+              <h3 data-i18n="about_c1_t">Dermatologist-led care</h3>
+              <p data-i18n="about_c1_d">Every treatment begins with an in-person clinical evaluation of your skin, scalp and expectations.</p>
+            </div>
+          </article>
+          <article class="q-card">
+            <div>
+              <h3 data-i18n="about_c2_t">Two South Mumbai clinics</h3>
+              <p data-i18n="about_c2_d">Conveniently located at Opera House and Colaba, open Monday to Saturday from 10:30 AM to 7:00 PM.</p>
+            </div>
+          </article>
+          <article class="q-card">
+            <div>
+              <h3 data-i18n="about_c3_t">Trilingual transparency</h3>
+              <p data-i18n="about_c3_d">Full rate lists, doctor registration information and patient rights are accessible in English, Hindi and Marathi.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container two two--center">
+        <div>
+          <h2 class="section-title" data-i18n="doctor_name">Dr. Deepam Shah</h2>
+          <p class="section-lead" data-i18n="doctor_bio">MD, DNB, FAM. Dermatologist, cosmetologist and hair transplant surgeon, and founder of Viva, with over 12 years of experience.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.75rem">
+            <a class="btn btn--primary" href="#doctor" data-route="doctor" data-i18n="view_doctor">View Doctor Details</a>
+            <a class="btn" href="#contact" data-route="contact" data-i18n="nav_contact">Contact</a>
+          </div>
+        </div>
+        <img class="photo" src="https://vivaaestheticclinic.com/wp-content/uploads/2026/04/Dr.-Deepam-Shah-1.webp" alt="Dr. Deepam Shah" loading="lazy" data-i18n-alt="doctor_name">
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 3: TREATMENTS -->
+  <div class="page" id="page-treatments" data-page="treatments">
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title" data-i18n="treatments_title">Treatments</h1>
+        <p class="section-lead" data-i18n="treatments_lead">Suitability and results vary. Every treatment starts with an in-person consultation.</p>
+        <div class="treatments-grid" id="treatmentsGrid"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 4: DOCTOR & REGISTRATION -->
+  <div class="page" id="page-doctor" data-page="doctor">
+    <section class="section section--white">
+      <div class="container two two--center">
+        <img class="photo" src="https://vivaaestheticclinic.com/wp-content/uploads/2026/04/Dr.-Deepam-Shah-1.webp" alt="Dr. Deepam Shah" loading="lazy" data-i18n-alt="doctor_name">
+        <div>
+          <h1 class="section-title" data-i18n="doctor_name">Dr. Deepam Shah</h1>
+          <p class="section-lead" data-i18n="doctor_bio">MD, DNB, FAM. Dermatologist, cosmetologist and hair transplant surgeon, and founder of Viva, with over 12 years of experience.</p>
+          <a class="btn btn--primary" href="#appointment" data-route="appointment" data-i18n="hero_btn1">Book a Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="practitioners-anchor">
+      <div class="container">
+        <div class="compliance-banner">
+          <div>
+            <strong data-i18n="compliance_title">Patient Transparency & Information</strong>
+            <p data-i18n="compliance_desc">In accordance with Maharashtra Clinical Establishments transparency guidelines, rate lists, practitioner credentials and patient rights are available in Marathi, Hindi and English.</p>
+          </div>
+          <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang_aria">
+            <button type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+            <button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          </div>
+        </div>
+
+        <h2 class="section-title" data-i18n="prac_title">Practitioners & Registration</h2>
+        <div class="two">
+          <div class="info-card">
+            <h3 data-i18n="doctor_name">Dr. Deepam Shah</h3>
+            <dl>
+              <dt data-i18n="lbl_qual">Qualifications</dt>
+              <dd data-i18n="val_qual">MD, DNB, FAM</dd>
+              <dt data-i18n="lbl_spec">Speciality</dt>
+              <dd data-i18n="val_spec">Dermatologist, Cosmetologist & Hair Transplant Surgeon</dd>
+              <dt data-i18n="lbl_regno">Registration number</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_council">Medical council</dt>
+              <dd data-i18n="val_council">Maharashtra Medical Council (registration details to be confirmed by clinic)</dd>
+              <dt data-i18n="lbl_hours">Consultation hours</dt>
+              <dd data-i18n="val_hours">Monday – Saturday, 10:30 AM – 7:00 PM, by appointment</dd>
+            </dl>
+          </div>
+          <div class="info-card">
+            <h3 data-i18n="clinic_reg_title">Clinic registration</h3>
+            <dl>
+              <dt data-i18n="lbl_regname">Registered name</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_certno">Certificate number</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_authority">Issuing authority</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_validity">Validity</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_certcopy">Certificate copy</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 5: RATE LIST -->
+  <div class="page" id="page-rates" data-page="rates">
+    <section class="section section--white">
+      <div class="container">
+        <div class="compliance-banner">
+          <div>
+            <strong data-i18n="compliance_title">Patient Transparency & Information</strong>
+            <p data-i18n="rates_banner">Rates and charges are displayed in Marathi, Hindi and English as per Maharashtra Clinical Establishments transparency guidelines. No charges exceed the confirmed rate card without prior written consent.</p>
+          </div>
+          <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang_aria">
+            <button type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+            <button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          </div>
+        </div>
+
+        <h1 class="section-title" data-i18n="rates_title">Rate List & Charges</h1>
+        <p class="section-lead" data-i18n="rates_intro">Please confirm the applicable charges with the clinic before your appointment.</p>
+
+        <div class="tools">
+          <select id="cat" aria-label="Category" data-i18n-aria="cat_aria"></select>
+          <input id="q" type="search" placeholder="Search services" aria-label="Search rates" data-i18n-placeholder="search_ph" data-i18n-aria="search_aria">
+          <button type="button" class="btn print" data-p="rates" data-i18n="download_pdf">Download PDF</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="th_service">Service</th>
+                <th data-i18n="th_desc">Description</th>
+                <th data-i18n="th_rate">Rate</th>
+                <th data-i18n="th_unit">Unit</th>
+                <th data-i18n="th_included">Included</th>
+                <th data-i18n="th_excluded">Excluded</th>
+              </tr>
+            </thead>
+            <tbody id="ratesBody"></tbody>
+          </table>
+        </div>
+
+        <p class="rate-note" data-i18n="rates_updated">Last updated: awaiting clinic verification. Revision history: draft 1, no rates published.</p>
+        <p class="rate-note"><a class="ul" href="#billing" data-route="billing" data-i18n="view_billing">View Billing & Emergency Information</a></p>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 6: PATIENT RIGHTS -->
+  <div class="page" id="page-rights" data-page="rights">
+    <section class="section section--white">
+      <div class="container">
+        <div class="subnav" aria-label="Patient information sections">
+          <a href="#rights" data-route="rights" aria-current="page" data-i18n="nav_rights">Patient Rights</a>
+          <a href="#billing" data-route="billing" data-i18n="nav_billing">Billing & Emergency</a>
+          <a href="#grievance" data-route="grievance" data-i18n="nav_grievance">Grievance & Complaints</a>
+          <a href="#legal" data-route="legal" data-i18n="nav_policies">Policies</a>
+        </div>
+
+        <h1 class="section-title" data-i18n="rights_title">Patient Rights</h1>
+        <p class="section-lead" data-i18n="rights_intro">Subject headings only. The final statutory text must be verified before publication.</p>
+        <div class="info-card">
+          <ol class="clean-list" id="rl"></ol>
+          <button type="button" class="btn print" data-p="rights" data-i18n="print_btn">Print</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 7: BILLING & EMERGENCY -->
+  <div class="page" id="page-billing" data-page="billing">
+    <section class="section">
+      <div class="container">
+        <div class="subnav" aria-label="Patient information sections">
+          <a href="#rights" data-route="rights" data-i18n="nav_rights">Patient Rights</a>
+          <a href="#billing" data-route="billing" aria-current="page" data-i18n="nav_billing">Billing & Emergency</a>
+          <a href="#grievance" data-route="grievance" data-i18n="nav_grievance">Grievance & Complaints</a>
+          <a href="#legal" data-route="legal" data-i18n="nav_policies">Policies</a>
+        </div>
+
+        <h1 class="section-title" data-i18n="billing_title">Billing & Emergency</h1>
+        <div class="two">
+          <div class="info-card">
+            <h3 data-i18n="billing_sub">Billing Disclosures</h3>
+            <ul class="clean-list">
+              <li data-i18n="bill_1">Itemised bills, with a detailed breakup on request.</li>
+              <li data-i18n="bill_2">Estimates are discussed before elective treatment.</li>
+              <li data-i18n="bill_3">Additional charges are disclosed and need your consent.</li>
+              <li data-i18n="bill_4">Payment methods, insurance/TPA and government schemes: to be confirmed by clinic.</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3 data-i18n="emerg_sub">Emergency Care Notice</h3>
+            <p style="margin-bottom:.85rem" data-i18n="emerg_1">This clinic does not offer 24-hour emergency care. In an emergency, go to the nearest hospital.</p>
+            <p style="margin-bottom:1.25rem;color:var(--charcoal-soft)" data-i18n="emerg_2">Referral process and first-aid facilities: to be confirmed by clinic.</p>
+            <a class="btn btn--primary" href="tel:+919324589084" data-i18n="call_clinic">Call the clinic</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 8: GRIEVANCE & COMPLAINTS -->
+  <div class="page" id="page-grievance" data-page="grievance">
+    <section class="section section--white">
+      <div class="container">
+        <div class="subnav" aria-label="Patient information sections">
+          <a href="#rights" data-route="rights" data-i18n="nav_rights">Patient Rights</a>
+          <a href="#billing" data-route="billing" data-i18n="nav_billing">Billing & Emergency</a>
+          <a href="#grievance" data-route="grievance" aria-current="page" data-i18n="nav_grievance">Grievance & Complaints</a>
+          <a href="#legal" data-route="legal" data-i18n="nav_policies">Policies</a>
+        </div>
+
+        <h1 class="section-title" data-i18n="griev_title">Grievance & Complaints</h1>
+        <div class="two">
+          <div class="info-card">
+            <h3 data-i18n="griev_officer_title">Grievance Redressal Details</h3>
+            <dl>
+              <dt data-i18n="lbl_officer">Complaint officer</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_desig">Designation</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_contact_no">Contact number</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_email_off">Official email</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+              <dt data-i18n="lbl_resp">Response timeline</dt>
+              <dd data-i18n="tbc">To be confirmed by clinic</dd>
+            </dl>
+          </div>
+
+          <div class="info-card">
+            <form class="site-form" id="gf">
+              <label><span data-i18n="f_name">Your name</span><input name="gn" required></label>
+              <label><span data-i18n="f_mobile">Mobile number</span><input name="gm" type="tel" pattern="[0-9+ ]{8,15}" required></label>
+              <label><span data-i18n="f_email">Email (optional)</span><input name="ge" type="email"></label>
+              <label>
+                <span data-i18n="f_category">Category</span>
+                <select name="gc" id="gCat" required></select>
+              </label>
+              <label class="full"><span data-i18n="f_msg">Message</span><textarea name="gmsg" required></textarea></label>
+              <label class="check full"><input type="checkbox" required><span data-i18n="f_gconsent">I consent to these details being used to resolve my complaint.</span></label>
+              <div class="full">
+                <button type="submit" class="btn btn--primary" data-i18n="f_gsubmit">Submit demo complaint</button>
+                <p role="status" id="gs" class="form-status"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 9: POLICIES / LEGAL -->
+  <div class="page" id="page-legal" data-page="legal">
+    <section class="section">
+      <div class="container">
+        <div class="subnav" aria-label="Patient information sections">
+          <a href="#rights" data-route="rights" data-i18n="nav_rights">Patient Rights</a>
+          <a href="#billing" data-route="billing" data-i18n="nav_billing">Billing & Emergency</a>
+          <a href="#grievance" data-route="grievance" data-i18n="nav_grievance">Grievance & Complaints</a>
+          <a href="#legal" data-route="legal" aria-current="page" data-i18n="nav_policies">Policies</a>
+        </div>
+
+        <h1 class="section-title" data-i18n="legal_title">Policies</h1>
+        <details open><summary data-i18n="pol1_t">Privacy Policy</summary><p data-i18n="pol1_d">Draft for legal review. The forms collect only what is needed to respond to you. Appointment details are sent only when you send the WhatsApp message.</p></details>
+        <details><summary data-i18n="pol2_t">Terms & Conditions</summary><p data-i18n="pol2_d">Draft for legal review. Content is general information and may change.</p></details>
+        <details><summary data-i18n="pol3_t">Medical Disclaimer</summary><p data-i18n="pol3_d">This website is not medical advice. Results vary and no outcome is guaranteed.</p></details>
+        <details><summary data-i18n="pol4_t">Patient Data Handling</summary><p data-i18n="pol4_d">Draft. Storage, access and retention periods are to be confirmed by the clinic.</p></details>
+        <details><summary data-i18n="pol5_t">Cookies</summary><p data-i18n="pol5_d">This page sets no cookies of its own. Embedded Google Maps and fonts are third-party services.</p></details>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 10: BOOK APPOINTMENT -->
+  <div class="page" id="page-appointment" data-page="appointment">
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title" data-i18n="appt_title">Book an appointment</h1>
+        <p class="section-lead" data-i18n="appt_intro">This opens WhatsApp with your request filled in. Send it there to reach the clinic. Please leave out medical history.</p>
+        <div class="info-card" style="max-width:840px">
+          <form class="site-form" id="book">
+            <label><span data-i18n="f_name">Your name</span><input name="n" required></label>
+            <label><span data-i18n="f_mobile">Mobile number</span><input name="m" type="tel" pattern="[0-9+ ]{10,15}" required></label>
+            <label><span data-i18n="f_email">Email (optional)</span><input name="e" type="email"></label>
+            <label><span data-i18n="f_clinic">Clinic</span><select name="c" id="apptClinic"></select></label>
+            <label><span data-i18n="f_treatment">Treatment</span><select name="t" id="apptTreatment"></select></label>
+            <label><span data-i18n="f_date">Preferred date</span><input type="date" name="d" required></label>
+            <label><span data-i18n="f_time">Preferred time</span><input name="h" type="time" min="10:30" max="19:00" required></label>
+            <label class="check full"><input type="checkbox" required><span data-i18n="f_consent">I consent to being contacted about this appointment.</span></label>
+            <div class="full"><button type="submit" class="btn btn--primary" data-i18n="f_wa_btn">Continue on WhatsApp</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 11: CONTACT -->
+  <div class="page" id="page-contact" data-page="contact">
+    <section class="section section--white">
+      <div class="container">
+        <h1 class="section-title" data-i18n="contact_title">Visit us</h1>
+        <p class="section-lead" data-i18n="contact_lead">Monday to Saturday, 10:30 AM to 7:00 PM. In a medical emergency, go to the nearest hospital.</p>
+        <div class="two">
+          <div class="info-card">
+            <h3 data-i18n="clinic_oh">Opera House</h3>
+            <iframe title="Map of Opera House" loading="lazy" src="https://maps.google.com/maps?q=Panchratna+Building+Opera+House+Mumbai&output=embed"></iframe>
+            <p style="margin-bottom:.6rem" data-i18n="addr_oh">25A, 27B, 27C Ground Floor, Panchratna Building, Next to Roxy Theatre, Opera House, Mumbai – 400004</p>
+            <p><a class="ul" href="https://maps.app.goo.gl/GDL6dfNWfUfoKi3w8" target="_blank" rel="noopener" data-i18n="get_dir">Get directions</a></p>
+          </div>
+          <div class="info-card">
+            <h3 data-i18n="clinic_col">Colaba</h3>
+            <iframe title="Map of Colaba" loading="lazy" src="https://maps.google.com/maps?q=Apna+Ghar+Building+SBS+Road+Colaba+Mumbai&output=embed"></iframe>
+            <p style="margin-bottom:.6rem" data-i18n="addr_col">Shop No-4, Apna Ghar Building, Bella Court Society, SBS Road, Colaba, Mumbai – 400005</p>
+            <p><a class="ul" href="https://maps.app.goo.gl/YExszU9emMUX84aC8" target="_blank" rel="noopener" data-i18n="get_dir">Get directions</a></p>
+          </div>
+        </div>
+        <div class="info-card" style="margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between">
+          <div>
+            <strong data-i18n="f_phone_h">Phone Number</strong>
+            <p style="margin-top:.25rem"><a class="ul" href="tel:+919324589084">+91 93245 89084</a> · <a class="ul" href="tel:02235731556">022 3573 1556</a></p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:.75rem">
+            <a class="btn btn--primary" href="https://wa.me/919324589084" target="_blank" rel="noopener" data-i18n="wa_clinic">WhatsApp the clinic</a>
+            <a class="btn" href="#appointment" data-route="appointment" data-i18n="book_cta">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="f-cta">
+      <p data-i18n="f_cta_text">Skin or hair concern? Start with a consultation.</p>
+      <a class="btn btn--gold" href="#appointment" data-route="appointment" data-i18n="book_cta">Book Appointment</a>
+    </div>
+    <div class="f-grid">
+      <div>
+        <p class="f-brand"><span data-i18n="f_brand_top" style="display:inline;font:inherit;color:inherit">Viva</span><span data-i18n="f_brand_sub">Aesthetic Clinic</span></p>
+        <p data-i18n="f_bio">Dr. Deepam Shah is a dermatologist, cosmetologist and hair transplant surgeon practising in South Mumbai, offering skin, hair and aesthetic care.</p>
+        <div class="f-soc">
+          <a href="https://vivaaestheticclinic.com/" target="_blank" rel="noopener" data-i18n="soc_fb">Facebook</a>
+          <a href="https://vivaaestheticclinic.com/" target="_blank" rel="noopener" data-i18n="soc_ig">Instagram</a>
+          <a href="https://vivaaestheticclinic.com/" target="_blank" rel="noopener" data-i18n="soc_yt">YouTube</a>
+        </div>
+      </div>
+      <div>
+        <h2 data-i18n="f_quick">Quick Links</h2>
+        <ul>
+          <li><a href="#treatments" data-route="treatments" data-i18n="t0_t">Hair transplant</a></li>
+          <li><a href="#treatments" data-route="treatments" data-i18n="t7_t">Skin Treatments</a></li>
+          <li><a href="#treatments" data-route="treatments" data-i18n="t5_t">Laser hair removal</a></li>
+          <li><a href="#treatments" data-route="treatments" data-i18n="t1_t">PRP hair treatment</a></li>
+          <li><a href="#doctor" data-route="doctor" data-i18n="nav_doctor">Doctor</a></li>
+          <li><a href="#rates" data-route="rates" data-i18n="nav_rates">Rate List</a></li>
+          <li><a href="#contact" data-route="contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="f_hours_h">Working Hours</h2>
+        <p data-i18n="f_hours_v">Monday – Saturday<br>10:30 AM – 7:00 PM</p>
+        <h2 data-i18n="f_phone_h">Phone Number</h2>
+        <p><a href="tel:+919324589084">+91 93245 89084</a><br><a href="tel:02235731556">022 3573 1556</a></p>
+        <p><a class="ul" href="https://wa.me/919324589084" target="_blank" rel="noopener" data-i18n="wa_clinic">WhatsApp the clinic</a></p>
+      </div>
+      <div>
+        <h2 data-i18n="f_addr_h">Address</h2>
+        <p><a href="#contact" data-route="contact" data-i18n="addr_oh">25A, 27B, 27C Ground Floor, Panchratna Building, Next to Roxy Theatre, Opera House, Mumbai – 400004</a></p>
+        <p><a href="#contact" data-route="contact" data-i18n="addr_col">Shop No-4, Apna Ghar Building, Bella Court Society, SBS Road, Colaba, Mumbai – 400005</a></p>
+      </div>
+    </div>
+    <div class="f-end">
+      <a href="#rates" data-route="rates" data-i18n="nav_rates">Rate List</a>
+      <a href="#rights" data-route="rights" data-i18n="nav_rights">Patient Rights</a>
+      <a href="#billing" data-route="billing" data-i18n="nav_billing">Billing & Emergency</a>
+      <a href="#grievance" data-route="grievance" data-i18n="nav_grievance">Grievance & Complaints</a>
+      <a href="#legal" data-route="legal" data-i18n="f_legal">Privacy, Terms and Disclaimer</a>
+    </div>
+    <p class="f-note" data-i18n="f_copy">© 2026 Viva Aesthetic Clinic. All rights reserved.</p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions" data-i18n-aria="quick_aria">
+  <a href="#home" data-route="home">
+    <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+    <span data-i18n="nav_home">Home</span>
+  </a>
+  <a href="#rates" data-route="rates">
+    <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+    <span data-i18n="nav_rates">Rate List</span>
+  </a>
+  <a href="tel:+919324589084">
+    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 3.1 5.18 2 2 0 0 1 5.11 3h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L9 10.74a16 16 0 0 0 4.26 4.26l1.29-1.29a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg>
+    <span data-i18n="bar_call">Call</span>
+  </a>
+  <a href="#appointment" data-route="appointment">
+    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+    <span data-i18n="bar_book">Book</span>
+  </a>
+</nav>
+
+<dialog id="dlg">
+  <h3 id="dlgTitle"></h3>
+  <p id="dlgBody"></p>
+  <p data-i18n="dlg_note">Suitability, sessions and charges are decided after an in-person consultation.</p>
+  <div class="dlg-actions">
+    <a class="btn btn--primary" href="#appointment" data-route="appointment" id="dlgBook" data-i18n="book_cta">Book Appointment</a>
+    <button type="button" class="btn" id="dlgClose" data-i18n="close_btn">Close</button>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  const U = "https://vivaaestheticclinic.com/wp-content/uploads/";
+  const S = "https://vivaaestheticclinic.com/";
+
+  /* Complete Trilingual Dictionary: en (English), hi (Hindi), mr (Marathi) */
+  const I18N = {
+    en: {
+      brand: "Viva Aesthetic Clinic",
+      f_brand_top: "Viva",
+      f_brand_sub: "Aesthetic Clinic",
+      strip_hours: "Monday – Saturday, 10:30 AM – 7:00 PM",
+      nav_aria: "Primary",
+      lang_aria: "Language",
+      menu_aria: "Menu",
+      quick_aria: "Quick actions",
+      nav_home: "Home",
+      nav_about: "About",
+      nav_treatments: "Treatments",
+      nav_doctor: "Doctor",
+      nav_rates: "Rate List",
+      nav_rights: "Patient Rights",
+      nav_billing: "Billing & Emergency",
+      nav_grievance: "Grievance & Complaints",
+      nav_policies: "Policies",
+      nav_contact: "Contact",
+      book_cta: "Book Appointment",
+      bar_call: "Call",
+      bar_book: "Book",
+      close_btn: "Close",
+      details_btn: "Details",
+      download_pdf: "Download PDF",
+      print_btn: "Print",
+      tbc: "To be confirmed by clinic",
+      rate_tbc: "Rate to be confirmed by clinic.",
+      no_match: "No matching service.",
+      view_rates: "View Rate List",
+      view_doctor: "View Doctor Details",
+      view_rights: "View Patient Rights",
+      view_billing: "View Billing & Emergency Information",
+
+      hero_loc: "Opera House and Colaba, Mumbai",
+      hero_title: "Where skin science meets aesthetic care.",
+      hero_desc: "Skin, hair and aesthetic treatments guided by a dermatologist, at Opera House and Colaba.",
+      hero_btn1: "Book a Consultation",
+      hero_btn2: "Explore Treatments",
+      hero_scroll: "Scroll to discover",
+
+      concern_title: "What brings you in?",
+      concern_desc: "Pick a concern to see related treatments. This is a guide to the page, not a diagnosis.",
+
+      aesthetics_title: "Where Aesthetics Meet You",
+      aesthetics_desc: "Advanced skin and hair treatments, chosen around you and your concern.",
+
+      compliance_title: "Maharashtra Clinical Establishments Transparency",
+      compliance_desc: "In accordance with Maharashtra Clinical Establishments transparency guidelines, rate lists, practitioner credentials and patient rights are available in Marathi, Hindi and English.",
+      rates_banner: "Rates and charges are displayed in Marathi, Hindi and English as per Maharashtra Clinical Establishments transparency guidelines. No charges exceed the confirmed rate card without prior written consent.",
+
+      about_title: "Care that begins by listening",
+      about_desc: "Viva brings dermatology, cosmetology, hair restoration and aesthetic care together in two South Mumbai clinics.",
+      about_c1_t: "Dermatologist-led care",
+      about_c1_d: "Every treatment begins with an in-person clinical evaluation of your skin, scalp and expectations.",
+      about_c2_t: "Two South Mumbai clinics",
+      about_c2_d: "Conveniently located at Opera House and Colaba, open Monday to Saturday from 10:30 AM to 7:00 PM.",
+      about_c3_t: "Trilingual transparency",
+      about_c3_d: "Full rate lists, doctor registration information and patient rights are accessible in English, Hindi and Marathi.",
+
+      treatments_title: "Treatments",
+      treatments_lead: "Suitability and results vary. Every treatment starts with an in-person consultation.",
+      t0_t: "Hair transplant",
+      t1_t: "PRP hair treatment",
+      t2_t: "Botox and fillers",
+      t3_t: "HIFU",
+      t4_t: "Laser skin treatments",
+      t5_t: "Laser hair removal",
+      t6_t: "Dermatology",
+      t7_t: "Skin Treatments",
+      t8_t: "Viva Signature",
+      dlg_note: "Suitability, sessions and charges are decided after an in-person consultation.",
+
+      doctor_name: "Dr. Deepam Shah",
+      doctor_short: "Dr. Deepam Shah — MD, DNB, FAM. Dermatologist, cosmetologist and hair transplant surgeon.",
+      doctor_bio: "MD, DNB, FAM. Dermatologist, cosmetologist and hair transplant surgeon, and founder of Viva, with over 12 years of experience.",
+      prac_title: "Practitioners & Registration",
+      lbl_qual: "Qualifications",
+      val_qual: "MD, DNB, FAM",
+      lbl_spec: "Speciality",
+      val_spec: "Dermatologist, Cosmetologist & Hair Transplant Surgeon",
+      lbl_regno: "Registration number",
+      lbl_council: "Medical council",
+      val_council: "Maharashtra Medical Council (registration details to be confirmed by clinic)",
+      lbl_hours: "Consultation hours",
+      val_hours: "Monday – Saturday, 10:30 AM – 7:00 PM, by appointment",
+      clinic_reg_title: "Clinic registration",
+      lbl_regname: "Registered name",
+      lbl_certno: "Certificate number",
+      lbl_authority: "Issuing authority",
+      lbl_validity: "Validity",
+      lbl_certcopy: "Certificate copy",
+
+      rates_title: "Rate List & Charges",
+      rates_intro: "Please confirm the applicable charges with the clinic before your appointment.",
+      cat_aria: "Category",
+      search_aria: "Search rates",
+      search_ph: "Search services",
+      cat_all: "All categories",
+      th_service: "Service",
+      th_desc: "Description",
+      th_rate: "Rate",
+      th_unit: "Unit",
+      th_included: "Included",
+      th_excluded: "Excluded",
+      rates_updated: "Last updated: awaiting clinic verification. Revision history: draft 1, no rates published.",
+
+      rights_title: "Patient Rights",
+      rights_short: "Read patient rights, billing disclosures, emergency notices and grievance redressal details.",
+      rights_intro: "Subject headings only. The final statutory text must be verified before publication.",
+
+      billing_title: "Billing & Emergency",
+      billing_sub: "Billing Disclosures",
+      bill_1: "Itemised bills, with a detailed breakup on request.",
+      bill_2: "Estimates are discussed before elective treatment.",
+      bill_3: "Additional charges are disclosed and need your consent.",
+      bill_4: "Payment methods, insurance/TPA and government schemes: to be confirmed by clinic.",
+      emerg_sub: "Emergency Care Notice",
+      emerg_1: "This clinic does not offer 24-hour emergency care. In an emergency, go to the nearest hospital.",
+      emerg_2: "Referral process and first-aid facilities: to be confirmed by clinic.",
+      call_clinic: "Call the clinic",
+
+      griev_title: "Grievance & Complaints",
+      griev_officer_title: "Grievance Redressal Details",
+      lbl_officer: "Complaint officer",
+      lbl_desig: "Designation",
+      lbl_contact_no: "Contact number",
+      lbl_email_off: "Official email",
+      lbl_resp: "Response timeline",
+      f_category: "Category",
+      f_msg: "Message",
+      f_gconsent: "I consent to these details being used to resolve my complaint.",
+      f_gsubmit: "Submit demo complaint",
+      g_demo_msg: "Demo only: your details passed validation. Nothing was sent or saved. Please call the clinic to complain.",
+
+      legal_title: "Policies",
+      pol1_t: "Privacy Policy",
+      pol1_d: "Draft for legal review. The forms collect only what is needed to respond to you. Appointment details are sent only when you send the WhatsApp message.",
+      pol2_t: "Terms & Conditions",
+      pol2_d: "Draft for legal review. Content is general information and may change.",
+      pol3_t: "Medical Disclaimer",
+      pol3_d: "This website is not medical advice. Results vary and no outcome is guaranteed.",
+      pol4_t: "Patient Data Handling",
+      pol4_d: "Draft. Storage, access and retention periods are to be confirmed by the clinic.",
+      pol5_t: "Cookies",
+      pol5_d: "This page sets no cookies of its own. Embedded Google Maps and fonts are third-party services.",
+
+      appt_title: "Book an appointment",
+      appt_intro: "This opens WhatsApp with your request filled in. Send it there to reach the clinic. Please leave out medical history.",
+      f_name: "Your name",
+      f_mobile: "Mobile number",
+      f_email: "Email (optional)",
+      f_clinic: "Clinic",
+      f_treatment: "Treatment",
+      f_date: "Preferred date",
+      f_time: "Preferred time",
+      f_consent: "I consent to being contacted about this appointment.",
+      f_wa_btn: "Continue on WhatsApp",
+
+      contact_title: "Visit us",
+      contact_lead: "Monday to Saturday, 10:30 AM to 7:00 PM. In a medical emergency, go to the nearest hospital.",
+      clinic_oh: "Opera House",
+      clinic_col: "Colaba",
+      addr_oh: "25A, 27B, 27C Ground Floor, Panchratna Building, Next to Roxy Theatre, Opera House, Mumbai – 400004",
+      addr_col: "Shop No-4, Apna Ghar Building, Bella Court Society, SBS Road, Colaba, Mumbai – 400005",
+      get_dir: "Get directions",
+      wa_clinic: "WhatsApp the clinic",
+
+      f_cta_text: "Skin or hair concern? Start with a consultation.",
+      f_bio: "Dr. Deepam Shah is a dermatologist, cosmetologist and hair transplant surgeon practising in South Mumbai, offering skin, hair and aesthetic care.",
+      soc_fb: "Facebook",
+      soc_ig: "Instagram",
+      soc_yt: "YouTube",
+      f_quick: "Quick Links",
+      f_hours_h: "Working Hours",
+      f_hours_v: "Monday – Saturday<br>10:30 AM – 7:00 PM",
+      f_phone_h: "Phone Number",
+      f_addr_h: "Address",
+      f_legal: "Privacy, Terms and Disclaimer",
+      f_copy: "© 2026 Viva Aesthetic Clinic. All rights reserved."
+    },
+
+    hi: {
+      brand: "विवा एस्थेटिक क्लिनिक",
+      f_brand_top: "विवा",
+      f_brand_sub: "एस्थेटिक क्लिनिक",
+      strip_hours: "सोमवार – शनिवार, सुबह 10:30 – शाम 7:00",
+      nav_aria: "मुख्य मेनू",
+      lang_aria: "भाषा",
+      menu_aria: "मेनू",
+      quick_aria: "त्वरित विकल्प",
+      nav_home: "होम",
+      nav_about: "परिचय",
+      nav_treatments: "उपचार",
+      nav_doctor: "डॉक्टर",
+      nav_rates: "दर सूची",
+      nav_rights: "रोगी अधिकार",
+      nav_billing: "बिलिंग और आपातकाल",
+      nav_grievance: "शिकायत निवारण",
+      nav_policies: "नीतियाँ",
+      nav_contact: "संपर्क",
+      book_cta: "अपॉइंटमेंट लें",
+      bar_call: "कॉल",
+      bar_book: "बुक करें",
+      close_btn: "बंद करें",
+      details_btn: "विवरण",
+      download_pdf: "PDF डाउनलोड करें",
+      print_btn: "प्रिंट करें",
+      tbc: "क्लिनिक द्वारा पुष्टि बाकी",
+      rate_tbc: "दर की पुष्टि क्लिनिक करेगा।",
+      no_match: "कोई मेल खाने वाली सेवा नहीं मिली।",
+      view_rates: "दर सूची देखें",
+      view_doctor: "डॉक्टर की जानकारी देखें",
+      view_rights: "रोगी अधिकार देखें",
+      view_billing: "बिलिंग और आपातकालीन जानकारी देखें",
+
+      hero_loc: "ओपेरा हाउस और कोलाबा, मुंबई",
+      hero_title: "जहाँ त्वचा विज्ञान और सौंदर्य देखभाल मिलते हैं।",
+      hero_desc: "ओपेरा हाउस और कोलाबा में त्वचा विशेषज्ञ के मार्गदर्शन में त्वचा, बाल और सौंदर्य उपचार।",
+      hero_btn1: "परामर्श बुक करें",
+      hero_btn2: "उपचार देखें",
+      hero_scroll: "अधिक जानने के लिए नीचे स्क्रॉल करें",
+
+      concern_title: "आप किस लिए आना चाहते हैं?",
+      concern_desc: "संबंधित उपचार देखने के लिए एक समस्या चुनें। यह केवल जानकारी के लिए मार्गदर्शिका है, निदान नहीं।",
+
+      aesthetics_title: "सौंदर्य देखभाल, आपके लिए",
+      aesthetics_desc: "आपकी त्वचा और बालों की जरूरत के अनुसार चुने गए आधुनिक उपचार।",
+
+      compliance_title: "महाराष्ट्र क्लिनिकल एस्टैब्लिशमेंट पारदर्शिता",
+      compliance_desc: "महाराष्ट्र सरकार के क्लिनिकल एस्टैब्लिशमेंट पारदर्शिता दिशानिर्देशों के अनुसार दर सूची, डॉक्टर की जानकारी और रोगी अधिकार मराठी, हिन्दी और अंग्रेजी में उपलब्ध हैं।",
+      rates_banner: "महाराष्ट्र क्लिनिकल एस्टैब्लिशमेंट दिशानिर्देशों के अनुसार दर सूची और शुल्क मराठी, हिन्दी और अंग्रेजी में उपलब्ध हैं। पूर्व लिखित सहमति के बिना निर्धारित दर से अधिक शुल्क नहीं लिया जाता।",
+
+      about_title: "देखभाल, जो सुनने से शुरू होती है",
+      about_desc: "विवा दक्षिण मुंबई के दो क्लिनिकों में त्वचा रोग चिकित्सा, कॉस्मेटोलॉजी, हेयर ट्रांसप्लांट और सौंदर्य देखभाल एक साथ प्रदान करता है।",
+      about_c1_t: "त्वचा विशेषज्ञ के नेतृत्व में देखभाल",
+      about_c1_d: "हर उपचार की शुरुआत आपकी त्वचा, स्कैल्प और अपेक्षाओं की प्रत्यक्ष जांच से होती है।",
+      about_c2_t: "दक्षिण मुंबई में दो क्लिनिक",
+      about_c2_d: "ओपेरा हाउस और कोलाबा में सोमवार से शनिवार सुबह 10:30 से शाम 7:00 बजे तक उपलब्ध।",
+      about_c3_t: "त्रिभाषी पारदर्शिता",
+      about_c3_d: "पूरी दर सूची, डॉक्टर पंजीकरण विवरण और रोगी अधिकार अंग्रेजी, हिन्दी और मराठी में उपलब्ध हैं।",
+
+      treatments_title: "उपचार",
+      treatments_lead: "उपयुक्तता और परिणाम व्यक्ति के अनुसार अलग हो सकते हैं। हर उपचार प्रत्यक्ष परामर्श से शुरू होता है।",
+      t0_t: "हेयर ट्रांसप्लांट",
+      t1_t: "बालों के लिए PRP उपचार",
+      t2_t: "बोटॉक्स और फिलर्स",
+      t3_t: "HIFU",
+      t4_t: "त्वचा के लेज़र उपचार",
+      t5_t: "लेज़र से बाल हटाना",
+      t6_t: "त्वचा रोग चिकित्सा",
+      t7_t: "त्वचा उपचार",
+      t8_t: "विवा सिग्नेचर",
+      dlg_note: "उपयुक्तता, सत्रों की संख्या और शुल्क प्रत्यक्ष परामर्श के बाद तय किए जाते हैं।",
+
+      doctor_name: "डॉ. दीपम शाह",
+      doctor_short: "डॉ. दीपम शाह — MD, DNB, FAM। त्वचा विशेषज्ञ, कॉस्मेटोलॉजिस्ट और हेयर ट्रांसप्लांट सर्जन।",
+      doctor_bio: "MD, DNB, FAM। 12 से अधिक वर्षों के अनुभव के साथ त्वचा विशेषज्ञ, कॉस्मेटोलॉजिस्ट, हेयर ट्रांसप्लांट सर्जन और विवा के संस्थापक।",
+      prac_title: "चिकित्सक और पंजीकरण",
+      lbl_qual: "योग्यता",
+      val_qual: "MD, DNB, FAM",
+      lbl_spec: "विशेषज्ञता",
+      val_spec: "त्वचा विशेषज्ञ, कॉस्मेटोलॉजिस्ट और हेयर ट्रांसप्लांट सर्जन",
+      lbl_regno: "पंजीकरण संख्या",
+      lbl_council: "मेडिकल काउंसिल",
+      val_council: "महाराष्ट्र मेडिकल काउंसिल (पंजीकरण विवरण क्लिनिक द्वारा पुष्टि बाकी)",
+      lbl_hours: "परामर्श समय",
+      val_hours: "सोमवार – शनिवार, सुबह 10:30 – शाम 7:00, अपॉइंटमेंट द्वारा",
+      clinic_reg_title: "क्लिनिक पंजीकरण",
+      lbl_regname: "पंजीकृत नाम",
+      lbl_certno: "प्रमाणपत्र संख्या",
+      lbl_authority: "जारी करने वाला प्राधिकरण",
+      lbl_validity: "वैधता",
+      lbl_certcopy: "प्रमाणपत्र प्रति",
+
+      rates_title: "दर सूची और शुल्क",
+      rates_intro: "अपॉइंटमेंट से पहले कृपया क्लिनिक से लागू शुल्क की पुष्टि करें।",
+      cat_aria: "श्रेणी",
+      search_aria: "दरें खोजें",
+      search_ph: "सेवाएँ खोजें",
+      cat_all: "सभी श्रेणियाँ",
+      th_service: "सेवा",
+      th_desc: "विवरण",
+      th_rate: "दर",
+      th_unit: "इकाई",
+      th_included: "शामिल",
+      th_excluded: "शामिल नहीं",
+      rates_updated: "अंतिम अपडेट: क्लिनिक सत्यापन लंबित। संशोधन इतिहास: ड्राफ्ट 1, कोई दर प्रकाशित नहीं।",
+
+      rights_title: "रोगी अधिकार",
+      rights_short: "रोगी अधिकार, बिलिंग जानकारी, आपातकालीन सूचना और शिकायत निवारण विवरण पढ़ें।",
+      rights_intro: "केवल विषय शीर्षक। अंतिम वैधानिक पाठ का प्रकाशन से पहले सत्यापन आवश्यक है।",
+
+      billing_title: "बिलिंग और आपातकाल",
+      billing_sub: "बिलिंग विवरण",
+      bill_1: "आइटमाइज्ड बिल, अनुरोध पर विस्तृत विवरण के साथ।",
+      bill_2: "वैकल्पिक उपचार से पहले अनुमानित खर्च की चर्चा की जाती है।",
+      bill_3: "अतिरिक्त शुल्क पहले बताए जाते हैं और आपकी सहमति आवश्यक होती है।",
+      bill_4: "भुगतान के तरीके, बीमा/TPA और सरकारी योजनाएँ: क्लिनिक द्वारा पुष्टि बाकी।",
+      emerg_sub: "आपातकालीन देखभाल सूचना",
+      emerg_1: "यह क्लिनिक 24 घंटे आपातकालीन सेवा प्रदान नहीं करता है। आपात स्थिति में नजदीकी अस्पताल जाएँ।",
+      emerg_2: "रेफरल प्रक्रिया और प्राथमिक उपचार सुविधाएँ: क्लिनिक द्वारा पुष्टि बाकी।",
+      call_clinic: "क्लिनिक को कॉल करें",
+
+      griev_title: "शिकायत निवारण",
+      griev_officer_title: "शिकायत अधिकारी विवरण",
+      lbl_officer: "शिकायत अधिकारी",
+      lbl_desig: "पदनाम",
+      lbl_contact_no: "संपर्क नंबर",
+      lbl_email_off: "आधिकारिक ईमेल",
+      lbl_resp: "प्रतिक्रिया समयसीमा",
+      f_category: "श्रेणी",
+      f_msg: "संदेश",
+      f_gconsent: "मैं सहमति देता/देती हूँ कि इन विवरणों का उपयोग मेरी शिकायत के समाधान के लिए किया जाए।",
+      f_gsubmit: "डेमो शिकायत दर्ज करें",
+      g_demo_msg: "केवल डेमो: आपके विवरण सत्यापित हो गए हैं। कुछ भी भेजा या सहेजा नहीं गया। शिकायत के लिए कृपया क्लिनिक को कॉल करें।",
+
+      legal_title: "नीतियाँ",
+      pol1_t: "गोपनीयता नीति",
+      pol1_d: "कानूनी समीक्षा के लिए ड्राफ्ट। फ़ॉर्म केवल आपसे संपर्क करने हेतु आवश्यक जानकारी लेते हैं। अपॉइंटमेंट विवरण केवल आपके WhatsApp संदेश भेजने पर जाते हैं।",
+      pol2_t: "नियम और शर्तें",
+      pol2_d: "कानूनी समीक्षा के लिए ड्राफ्ट। सामग्री सामान्य जानकारी के लिए है और बदल सकती है।",
+      pol3_t: "चिकित्सा अस्वीकरण",
+      pol3_d: "यह वेबसाइट चिकित्सकीय सलाह नहीं है। परिणाम अलग-अलग हो सकते हैं और किसी परिणाम की गारंटी नहीं है।",
+      pol4_t: "रोगी डेटा प्रबंधन",
+      pol4_d: "ड्राफ्ट। संग्रहण, पहुँच और डेटा रखने की अवधि की पुष्टि क्लिनिक द्वारा की जानी है।",
+      pol5_t: "कुकीज़",
+      pol5_d: "यह पृष्ठ अपनी ओर से कोई कुकी सेट नहीं करता। एम्बेड किए गए Google Maps और फ़ॉन्ट तृतीय-पक्ष सेवाएँ हैं।",
+
+      appt_title: "अपॉइंटमेंट बुक करें",
+      appt_intro: "यह आपके विवरण के साथ WhatsApp खोलेगा। क्लिनिक तक पहुँचने के लिए इसे वहाँ भेजें। कृपया चिकित्सीय इतिहास न लिखें।",
+      f_name: "आपका नाम",
+      f_mobile: "मोबाइल नंबर",
+      f_email: "ईमेल (वैकल्पिक)",
+      f_clinic: "क्लिनिक",
+      f_treatment: "उपचार",
+      f_date: "पसंदीदा तारीख",
+      f_time: "पसंदीदा समय",
+      f_consent: "मैं इस अपॉइंटमेंट के संबंध में संपर्क किए जाने की सहमति देता/देती हूँ।",
+      f_wa_btn: "WhatsApp पर आगे बढ़ें",
+
+      contact_title: "हमसे मिलें",
+      contact_lead: "सोमवार से शनिवार, सुबह 10:30 से शाम 7:00 बजे तक। चिकित्सा आपात स्थिति में नजदीकी अस्पताल जाएँ।",
+      clinic_oh: "ओपेरा हाउस",
+      clinic_col: "कोलाबा",
+      addr_oh: "25A, 27B, 27C ग्राउंड फ्लोर, पंचरत्न बिल्डिंग, रॉक्सी थिएटर के पास, ओपेरा हाउस, मुंबई – 400004",
+      addr_col: "शॉप नं-4, अपना घर बिल्डिंग, बेला कोर्ट सोसाइटी, SBS रोड, कोलाबा, मुंबई – 400005",
+      get_dir: "दिशा-निर्देश देखें",
+      wa_clinic: "क्लिनिक को WhatsApp करें",
+
+      f_cta_text: "त्वचा या बालों की समस्या? परामर्श से शुरुआत करें।",
+      f_bio: "डॉ. दीपम शाह दक्षिण मुंबई में कार्यरत त्वचा विशेषज्ञ, कॉस्मेटोलॉजिस्ट और हेयर ट्रांसप्लांट सर्जन हैं, जो त्वचा, बाल और सौंदर्य देखभाल प्रदान करते हैं।",
+      soc_fb: "फेसबुक",
+      soc_ig: "इंस्टाग्राम",
+      soc_yt: "यूट्यूब",
+      f_quick: "त्वरित लिंक",
+      f_hours_h: "कार्य समय",
+      f_hours_v: "सोमवार – शनिवार<br>सुबह 10:30 – शाम 7:00",
+      f_phone_h: "फ़ोन नंबर",
+      f_addr_h: "पता",
+      f_legal: "गोपनीयता, नियम और अस्वीकरण",
+      f_copy: "© 2026 विवा एस्थेटिक क्लिनिक। सर्वाधिकार सुरक्षित।"
+    },
+
+    mr: {
+      brand: "व्हिव्हा एस्थेटिक क्लिनिक",
+      f_brand_top: "व्हिव्हा",
+      f_brand_sub: "एस्थेटिक क्लिनिक",
+      strip_hours: "सोमवार – शनिवार, सकाळी 10:30 – संध्याकाळी 7:00",
+      nav_aria: "मुख्य मेनू",
+      lang_aria: "भाषा",
+      menu_aria: "मेनू",
+      quick_aria: "झटपट पर्याय",
+      nav_home: "मुखपृष्ठ",
+      nav_about: "आमच्याबद्दल",
+      nav_treatments: "उपचार",
+      nav_doctor: "डॉक्टर",
+      nav_rates: "दरपत्रक",
+      nav_rights: "रुग्ण हक्क",
+      nav_billing: "बिलिंग आणि आपत्काल",
+      nav_grievance: "तक्रार निवारण",
+      nav_policies: "धोरणे",
+      nav_contact: "संपर्क",
+      book_cta: "अपॉइंटमेंट घ्या",
+      bar_call: "कॉल",
+      bar_book: "बुक करा",
+      close_btn: "बंद करा",
+      details_btn: "तपशील",
+      download_pdf: "PDF डाउनलोड करा",
+      print_btn: "प्रिंट करा",
+      tbc: "क्लिनिककडून पुष्टी बाकी",
+      rate_tbc: "दराची पुष्टी क्लिनिक करेल.",
+      no_match: "कोणतीही जुळणारी सेवा आढळली नाही.",
+      view_rates: "दरपत्रक पाहा",
+      view_doctor: "डॉक्टरांची माहिती पाहा",
+      view_rights: "रुग्ण हक्क पाहा",
+      view_billing: "बिलिंग आणि आपत्कालीन माहिती पाहा",
+
+      hero_loc: "ऑपेरा हाऊस आणि कुलाबा, मुंबई",
+      hero_title: "जिथे त्वचाविज्ञान आणि सौंदर्यसेवा एकत्र येतात.",
+      hero_desc: "ऑपेरा हाऊस आणि कुलाबा येथे त्वचारोगतज्ज्ञांच्या मार्गदर्शनाखाली त्वचा, केस आणि सौंदर्य उपचार.",
+      hero_btn1: "सल्ल्यासाठी वेळ घ्या",
+      hero_btn2: "उपचार पाहा",
+      hero_scroll: "अधिक जाणून घेण्यासाठी खाली स्क्रोल करा",
+
+      concern_title: "तुम्हाला कशासाठी यायचे आहे?",
+      concern_desc: "संबंधित उपचार पाहण्यासाठी तुमची समस्या निवडा. ही केवळ मार्गदर्शक माहिती आहे, निदान नाही.",
+
+      aesthetics_title: "सौंदर्यसेवा, तुमच्यासाठी",
+      aesthetics_desc: "तुमची त्वचा आणि केसांच्या गरजेनुसार निवडलेले आधुनिक उपचार.",
+
+      compliance_title: "महाराष्ट्र क्लिनिकल एस्टॅब्लिशमेंट पारदर्शकता",
+      compliance_desc: "महाराष्ट्र शासनाच्या क्लिनिकल एस्टॅब्लिशमेंट पारदर्शकता मार्गदर्शक तत्त्वांनुसार दरपत्रक, डॉक्टरांची माहिती आणि रुग्ण हक्क मराठी, हिंदी आणि इंग्रजी या तिन्ही भाषांमध्ये उपलब्ध आहेत.",
+      rates_banner: "महाराष्ट्र क्लिनिकल एस्टॅब्लिशमेंट मार्गदर्शक तत्त्वांनुसार दरपत्रक आणि शुल्क मराठी, हिंदी आणि इंग्रजी भाषेत उपलब्ध आहेत. पूर्व लेखी संमतीशिवाय निश्चित दरापेक्षा जास्त शुल्क आकारले जात नाही.",
+
+      about_title: "ऐकून घेण्यापासून सुरू होणारी काळजी",
+      about_desc: "व्हिव्हा दक्षिण मुंबईतील दोन क्लिनिकमध्ये त्वचारोग चिकित्सा, कॉस्मेटोलॉजी, केस प्रत्यारोपण आणि सौंदर्यसेवा एकत्र आणते.",
+      about_c1_t: "त्वचारोगतज्ज्ञांच्या मार्गदर्शनाखाली काळजी",
+      about_c1_d: "प्रत्येक उपचाराची सुरुवात तुमची त्वचा, टाळू आणि अपेक्षांच्या प्रत्यक्ष तपासणीने होते.",
+      about_c2_t: "दक्षिण मुंबईत दोन क्लिनिक",
+      about_c2_d: "ऑपेरा हाऊस आणि कुलाबा येथे सोमवार ते शनिवार सकाळी 10:30 ते संध्याकाळी 7:00 या वेळेत उपलब्ध.",
+      about_c3_t: "त्रिभाषिक पारदर्शकता",
+      about_c3_d: "संपूर्ण दरपत्रक, डॉक्टर नोंदणी तपशील आणि रुग्ण हक्क इंग्रजी, हिंदी आणि मराठी भाषांमध्ये उपलब्ध आहेत.",
+
+      treatments_title: "उपचार",
+      treatments_lead: "योग्यता आणि परिणाम व्यक्तीनुसार बदलतात. प्रत्येक उपचार प्रत्यक्ष सल्ल्याने सुरू होतो.",
+      t0_t: "केस प्रत्यारोपण",
+      t1_t: "केसांसाठी PRP उपचार",
+      t2_t: "बोटॉक्स आणि फिलर्स",
+      t3_t: "HIFU",
+      t4_t: "त्वचेचे लेझर उपचार",
+      t5_t: "लेझरने केस काढणे",
+      t6_t: "त्वचारोग चिकित्सा",
+      t7_t: "त्वचा उपचार",
+      t8_t: "व्हिव्हा सिग्नेचर",
+      dlg_note: "योग्यता, सत्रांची संख्या आणि शुल्क प्रत्यक्ष तपासणीनंतर ठरवले जाते.",
+
+      doctor_name: "डॉ. दीपम शाह",
+      doctor_short: "डॉ. दीपम शाह — MD, DNB, FAM. त्वचारोगतज्ज्ञ, कॉस्मेटोलॉजिस्ट आणि केस प्रत्यारोपण शल्यचिकित्सक.",
+      doctor_bio: "MD, DNB, FAM. 12 वर्षांपेक्षा जास्त अनुभवासह त्वचारोगतज्ज्ञ, कॉस्मेटोलॉजिस्ट, केस प्रत्यारोपण शल्यचिकित्सक आणि व्हिव्हाचे संस्थापक.",
+      prac_title: "डॉक्टर आणि नोंदणी",
+      lbl_qual: "पात्रता",
+      val_qual: "MD, DNB, FAM",
+      lbl_spec: "विशेषज्ञता",
+      val_spec: "त्वचारोगतज्ज्ञ, कॉस्मेटोलॉजिस्ट आणि केस प्रत्यारोपण शल्यचिकित्सक",
+      lbl_regno: "नोंदणी क्रमांक",
+      lbl_council: "वैद्यकीय परिषद",
+      val_council: "महाराष्ट्र वैद्यकीय परिषद (नोंदणी तपशील क्लिनिककडून पुष्टी बाकी)",
+      lbl_hours: "तपासणीची वेळ",
+      val_hours: "सोमवार – शनिवार, सकाळी 10:30 – संध्याकाळी 7:00, अपॉइंटमेंटनुसार",
+      clinic_reg_title: "क्लिनिक नोंदणी",
+      lbl_regname: "नोंदणीकृत नाव",
+      lbl_certno: "प्रमाणपत्र क्रमांक",
+      lbl_authority: "जारी करणारे प्राधिकरण",
+      lbl_validity: "वैधता",
+      lbl_certcopy: "प्रमाणपत्र प्रत",
+
+      rates_title: "दरपत्रक आणि शुल्क",
+      rates_intro: "अपॉइंटमेंटपूर्वी कृपया क्लिनिककडून लागू शुल्काची खात्री करा.",
+      cat_aria: "प्रकार",
+      search_aria: "दर शोधा",
+      search_ph: "सेवा शोधा",
+      cat_all: "सर्व प्रकार",
+      th_service: "सेवा",
+      th_desc: "वर्णन",
+      th_rate: "दर",
+      th_unit: "एकक",
+      th_included: "समाविष्ट",
+      th_excluded: "समाविष्ट नाही",
+      rates_updated: "शेवटचे अपडेट: क्लिनिक पडताळणी प्रलंबित. सुधारणा इतिहास: मसुदा 1, कोणतेही दर प्रसिद्ध नाहीत.",
+
+      rights_title: "रुग्ण हक्क",
+      rights_short: "रुग्ण हक्क, बिलिंग माहिती, आपत्कालीन सूचना आणि तक्रार निवारण तपशील वाचा.",
+      rights_intro: "केवळ विषय शीर्षके. अंतिम वैधानिक मजकुराची प्रसिद्धीपूर्वी पडताळणी आवश्यक आहे.",
+
+      billing_title: "बिलिंग आणि आपत्काल",
+      billing_sub: "बिलिंग तपशील",
+      bill_1: "तपशीलवार (आयटमाइज्ड) बिले, विनंतीनुसार संपूर्ण विभागणीसह.",
+      bill_2: "ऐच्छिक उपचारांपूर्वी अंदाजे खर्चाची चर्चा केली जाते.",
+      bill_3: "अतिरिक्त शुल्क आधीच सांगितले जाते आणि त्यासाठी तुमची संमती आवश्यक असते.",
+      bill_4: "पेमेंट पद्धती, विमा/TPA आणि शासकीय योजना: क्लिनिककडून पुष्टी बाकी.",
+      emerg_sub: "आपत्कालीन सेवा सूचना",
+      emerg_1: "हे क्लिनिक 24 तास आपत्कालीन सेवा देत नाही. आपत्कालीन परिस्थितीत जवळच्या रुग्णालयात जा.",
+      emerg_2: "रेफरल प्रक्रिया आणि प्रथमोपचार सुविधा: क्लिनिककडून पुष्टी बाकी.",
+      call_clinic: "क्लिनिकला कॉल करा",
+
+      griev_title: "तक्रार निवारण",
+      griev_officer_title: "तक्रार अधिकारी तपशील",
+      lbl_officer: "तक्रार अधिकारी",
+      lbl_desig: "पदनाम",
+      lbl_contact_no: "संपर्क क्रमांक",
+      lbl_email_off: "अधिकृत ईमेल",
+      lbl_resp: "प्रतिसाद कालावधी",
+      f_category: "प्रकार",
+      f_msg: "संदेश",
+      f_gconsent: "माझी तक्रार सोडवण्यासाठी या तपशिलांचा वापर करण्यास माझी संमती आहे.",
+      f_gsubmit: "डेमो तक्रार नोंदवा",
+      g_demo_msg: "केवळ डेमो: तुमचे तपशील तपासले गेले आहेत. काहीही पाठवले किंवा जतन केले गेले नाही. तक्रारीसाठी कृपया क्लिनिकला कॉल करा.",
+
+      legal_title: "धोरणे",
+      pol1_t: "गोपनीयता धोरण",
+      pol1_d: "कायदेशीर पुनरावलोकनासाठी मसुदा. फॉर्म केवळ तुम्हाला प्रतिसाद देण्यासाठी आवश्यक माहिती गोळा करतात. अपॉइंटमेंट तपशील केवळ तुम्ही WhatsApp संदेश पाठवल्यावरच पाठवले जातात.",
+      pol2_t: "अटी व शर्ती",
+      pol2_d: "कायदेशीर पुनरावलोकनासाठी मसुदा. ही माहिती सर्वसाधारण स्वरूपाची असून त्यात बदल होऊ शकतात.",
+      pol3_t: "वैद्यकीय अस्वीकरण",
+      pol3_d: "ही वेबसाइट वैद्यकीय सल्ला नाही. परिणाम व्यक्तीनुसार बदलतात आणि कोणत्याही निकालाची हमी दिली जात नाही.",
+      pol4_t: "रुग्ण डेटा हाताळणी",
+      pol4_d: "मसुदा. साठवणूक, प्रवेश आणि डेटा ठेवण्याचा कालावधी क्लिनिककडून निश्चित केला जाईल.",
+      pol5_t: "कुकीज",
+      pol5_d: "हे पृष्ठ स्वतःच्या कोणत्याही कुकीज सेट करत नाही. एम्बेड केलेले Google Maps आणि फॉन्ट्स ही तृतीय-पक्ष सेवा आहेत.",
+
+      appt_title: "अपॉइंटमेंट बुक करा",
+      appt_intro: "यामुळे तुमची विनंती भरलेले WhatsApp उघडेल. क्लिनिकशी संपर्क साधण्यासाठी ते तिथे पाठवा. कृपया वैद्यकीय इतिहास लिहू नका.",
+      f_name: "तुमचे नाव",
+      f_mobile: "मोबाईल क्रमांक",
+      f_email: "ईमेल (ऐच्छिक)",
+      f_clinic: "क्लिनिक",
+      f_treatment: "उपचार",
+      f_date: "पसंतीची तारीख",
+      f_time: "पसंतीची वेळ",
+      f_consent: "या अपॉइंटमेंटसाठी माझ्याशी संपर्क साधण्यास माझी संमती आहे.",
+      f_wa_btn: "WhatsApp वर पुढे जा",
+
+      contact_title: "आम्हाला भेट द्या",
+      contact_lead: "सोमवार ते शनिवार, सकाळी 10:30 ते संध्याकाळी 7:00. वैद्यकीय आपत्कालीन परिस्थितीत जवळच्या रुग्णालयात जा.",
+      clinic_oh: "ऑपेरा हाऊस",
+      clinic_col: "कुलाबा",
+      addr_oh: "25A, 27B, 27C तळमजला, पंचरत्न बिल्डिंग, रॉक्सी थिएटरजवळ, ऑपेरा हाऊस, मुंबई – 400004",
+      addr_col: "शॉप क्र.-4, अपना घर बिल्डिंग, बेला कोर्ट सोसायटी, SBS रोड, कुलाबा, मुंबई – 400005",
+      get_dir: "दिशा-निर्देश पाहा",
+      wa_clinic: "क्लिनिकला WhatsApp करा",
+
+      f_cta_text: "त्वचा किंवा केसांची समस्या? सल्ल्यापासून सुरुवात करा.",
+      f_bio: "डॉ. दीपम शाह दक्षिण मुंबईत कार्यरत त्वचारोगतज्ज्ञ, कॉस्मेटोलॉजिस्ट आणि केस प्रत्यारोपण शल्यचिकित्सक आहेत.",
+      soc_fb: "फेसबुक",
+      soc_ig: "इंस्टाग्राम",
+      soc_yt: "यूट्यूब",
+      f_quick: "झटपट लिंक",
+      f_hours_h: "कामकाजाची वेळ",
+      f_hours_v: "सोमवार – शनिवार<br>सकाळी 10:30 – संध्याकाळी 7:00",
+      f_phone_h: "फोन नंबर",
+      f_addr_h: "पत्ता",
+      f_legal: "गोपनीयता, अटी आणि अस्वीकरण",
+      f_copy: "© 2026 व्हिव्हा एस्थेटिक क्लिनिक. सर्व हक्क राखीव."
+    }
+  };
+
+  /* Structured trilingual datasets */
+  const STORY = [
+    {
+      img: "2026/04/Viva-Slider-1.webp",
+      en: ["It starts with a question.", "Why is my hair thinning? Why won’t these marks fade? You don’t need to know the name of a treatment. Bring the worry. That is enough to begin."],
+      hi: ["शुरुआत एक सवाल से होती है।", "मेरे बाल क्यों झड़ रहे हैं? ये दाग क्यों नहीं जा रहे? आपको किसी उपचार का नाम जानने की जरूरत नहीं है। बस अपनी चिंता लेकर आएँ। यही शुरुआत के लिए काफी है।"],
+      mr: ["सुरुवात एका प्रश्नाने होते.", "माझे केस का विरळ होत आहेत? हे डाग का जात नाहीत? तुम्हाला कोणत्याही उपचाराचे नाव माहिती असण्याची गरज नाही. फक्त तुमची काळजी घेऊन या. तेवढे पुरेसे आहे."]
+    },
+    {
+      img: "2026/04/Dr.-Deepam-Shah-1.webp",
+      en: ["Then someone looks closely.", "Dr. Deepam Shah, dermatologist and hair transplant surgeon, founded Viva. A first visit looks at your skin or scalp, your medical history and what you hope will change."],
+      hi: ["फिर विशेषज्ञ ध्यान से जाँचते हैं।", "डॉ. दीपम शाह, त्वचा विशेषज्ञ और हेयर ट्रांसप्लांट सर्जन ने विवा की स्थापना की। पहली मुलाकात में आपकी त्वचा या स्कैल्प, मेडिकल इतिहास और अपेक्षाओं को समझा जाता है।"],
+      mr: ["मग तज्ज्ञ बारकाईने तपासणी करतात.", "त्वचारोगतज्ज्ञ आणि केस प्रत्यारोपण शल्यचिकित्सक डॉ. दीपम शाह यांनी व्हिव्हाची स्थापना केली. पहिल्या भेटीत तुमची त्वचा किंवा टाळू, वैद्यकीय इतिहास आणि अपेक्षा समजून घेतल्या जातात."]
+    },
+    {
+      img: "2026/04/Dr-Deepam-Shah-Dermatologist.webp",
+      en: ["You see the plan before you decide.", "Options, costs and timelines are discussed first. For a transplant, that includes checking the donor area and estimating grafts. Not everyone is a candidate."],
+      hi: ["निर्णय से पहले आप पूरी योजना देखते हैं।", "विकल्प, लागत और समयसीमा पर पहले चर्चा की जाती है। हेयर ट्रांसप्लांट में डोनर एरिया की जाँच और ग्राफ्ट अनुमान शामिल होता है। हर व्यक्ति इसके लिए उपयुक्त नहीं होता।"],
+      mr: ["निर्णय घेण्यापूर्वी तुम्ही संपूर्ण योजना पाहता.", "पर्याय, खर्च आणि कालावधी यावर आधी चर्चा केली जाते. केस प्रत्यारोपणासाठी डोनर एरियाची तपासणी आणि ग्राफ्ट्सचा अंदाज घेतला जातो. प्रत्येकजण यासाठी योग्य नसतो."]
+    },
+    {
+      img: "2026/04/get-glorious-hair-with-viva.webp",
+      en: ["Change arrives gradually.", "FUE moves healthy follicles from the back or sides of the scalp to thinning areas. Growth takes months, so follow-up is part of the story."],
+      hi: ["बदलाव धीरे-धीरे आता है।", "FUE तकनीक स्वस्थ हेयर फॉलिकल्स को पीछे या किनारों से पतले हिस्सों में स्थानांतरित करती है। बालों के विकास में महीनों लगते हैं, इसलिए फॉलो-अप देखभाल का महत्वपूर्ण हिस्सा है।"],
+      mr: ["बदल हळूहळू दिसून येतो.", "FUE पद्धतीमध्ये निरोगी केसांच्या मुळांना मागच्या किंवा बाजूच्या भागातून विरळ झालेल्या भागात बसवले जाते. वाढीस काही महिने लागतात, त्यामुळे फॉलो-अप हा उपचाराचा महत्त्वाचा भाग आहे."]
+    }
+  ];
+
+  const AESTHETICS = [
+    { slug: "pigmentation", en: "Pigmentation", hi: "पिगमेंटेशन", mr: "पिगमेंटेशन" },
+    { slug: "anti-ageing-treatments-in-mumbai", en: "Anti ageing", hi: "एंटी-एजिंग", mr: "अँटी-एजिंग" },
+    { slug: "injectables", en: "Injectables", hi: "इंजेक्टेबल्स", mr: "इंजेक्टेबल्स" },
+    { slug: "skin-tightening", en: "Skin tightening", hi: "स्किन टाइटनिंग", mr: "स्किन टायटनिंग" },
+    { slug: "skin-glow", en: "Skin glow", hi: "स्किन ग्लो", mr: "स्किन ग्लो" }
+  ];
+
+  const TREATMENTS = [
+    {
+      ph: "1584515933487-779824d29309",
+      en: ["Hair transplant", "Surgical restoration planned around your donor area and pattern of hair loss."],
+      hi: ["हेयर ट्रांसप्लांट", "आपके डोनर एरिया और बाल झड़ने के पैटर्न के अनुसार नियोजित सर्जिकल बहाली।"],
+      mr: ["केस प्रत्यारोपण", "तुमच्या डोनर एरिया आणि केस गळतीच्या प्रकारानुसार नियोजित शस्त्रक्रिया."]
+    },
+    {
+      ph: "1576091160550-2173dba999ef",
+      en: ["PRP hair treatment", "Platelet-rich plasma prepared from your own blood, after scalp evaluation."],
+      hi: ["बालों के लिए PRP उपचार", "स्कैल्प जाँच के बाद आपके अपने रक्त से तैयार प्लेटलेट-रिच प्लाज्मा उपचार।"],
+      mr: ["केसांसाठी PRP उपचार", "टाळूच्या तपासणीनंतर तुमच्या स्वतःच्या रक्तापासून तयार केलेला प्लेटलेट-रिच प्लाझ्मा उपचार."]
+    },
+    {
+      ph: "1570172619644-dfd03ed5d881",
+      en: ["Botox and fillers", "Injectable treatments assessed for balance and suitability."],
+      hi: ["बोटॉक्स और फिलर्स", "संतुलन और उपयुक्तता के आधार पर किए जाने वाले इंजेक्टेबल उपचार।"],
+      mr: ["बोटॉक्स आणि फिलर्स", "संतुलन आणि योग्यतेनुसार मूल्यांकन केलेले इंजेक्टेबल उपचार."]
+    },
+    {
+      ph: "1519823551278-64ac92734fb1",
+      en: ["HIFU", "Focused ultrasound for non-surgical skin tightening."],
+      hi: ["HIFU", "बिना सर्जरी त्वचा में कसाव के लिए फोकस्ड अल्ट्रासाउंड उपचार।"],
+      mr: ["HIFU", "शस्त्रक्रियेशिवाय त्वचा घट्ट करण्यासाठी फोकस्ड अल्ट्रासाऊंड उपचार."]
+    },
+    {
+      ph: "1556228578-0d85b1a4d571",
+      en: ["Laser skin treatments", "Care for pigmentation and texture under medical supervision."],
+      hi: ["त्वचा के लेज़र उपचार", "चिकित्सकीय देखरेख में पिगमेंटेशन और त्वचा की बनावट की देखभाल।"],
+      mr: ["त्वचेचे लेझर उपचार", "वैद्यकीय देखरेखीखाली पिगमेंटेशन आणि त्वचेच्या पोताची काळजी."]
+    },
+    {
+      ph: "1512290923902-8a9f81dc236c",
+      en: ["Laser hair removal", "Sessions planned around your skin type and hair growth cycle."],
+      hi: ["लेज़र से बाल हटाना", "आपकी त्वचा के प्रकार और बाल बढ़ने के चक्र के अनुसार नियोजित सत्र।"],
+      mr: ["लेझरने केस काढणे", "तुमच्या त्वचेचा प्रकार आणि केसांच्या वाढीच्या चक्रानुसार नियोजित सत्रे."]
+    },
+    {
+      ph: "1579684385127-1ef15d508118",
+      en: ["Dermatology", "Diagnosis and care for skin, scalp, nail and hair conditions."],
+      hi: ["त्वचा रोग चिकित्सा", "त्वचा, स्कैल्प, नाखून और बालों की समस्याओं का निदान और उपचार।"],
+      mr: ["त्वचारोग चिकित्सा", "त्वचा, टाळू, नखे आणि केसांच्या समस्यांचे निदान आणि उपचार."]
+    },
+    {
+      ph: "1598440947619-2c35fc9aa908",
+      en: ["Skin Treatments", "Peels, hydration and planned skin maintenance."],
+      hi: ["त्वचा उपचार", "पील्स, हाइड्रेशन और त्वचा की नियमित देखभाल।"],
+      mr: ["त्वचा उपचार", "पील्स, हायड्रेशन आणि नियोजित त्वचा निगा."]
+    },
+    {
+      ph: "1540555700478-4be289fbecef",
+      en: ["Viva Signature", "Combined skin and hair protocols chosen after evaluation."],
+      hi: ["विवा सिग्नेचर", "जाँच के बाद चुने गए संयुक्त त्वचा और बाल देखभाल प्रोटोकॉल।"],
+      mr: ["व्हिव्हा सिग्नेचर", "तपासणीनंतर निवडलेले एकत्रित त्वचा आणि केस उपचार प्रोटोकॉल."]
+    }
+  ];
+
+  const CONCERNS = [
+    { ids: [0, 1], en: "Hair fall or thinning", hi: "बाल झड़ना या पतले होना", mr: "केस गळणे किंवा विरळ होणे" },
+    { ids: [4, 7], en: "Marks and pigmentation", hi: "दाग और पिगमेंटेशन", mr: "डाग आणि पिगमेंटेशन" },
+    { ids: [2, 3], en: "Lines and firmness", hi: "झुर्रियाँ और कसाव", mr: "सुरकुत्या आणि घट्टपणा" },
+    { ids: [5], en: "Unwanted hair", hi: "अनचाहे बाल", mr: "नको असलेले केस" },
+    { ids: [6], en: "A skin condition", hi: "त्वचा की समस्या", mr: "त्वचेची समस्या" }
+  ];
+
+  const CATEGORIES = [
+    { key: "Consultation", en: "Consultation", hi: "परामर्श", mr: "सल्लामसलत" },
+    { key: "Procedures", en: "Procedures", hi: "प्रक्रियाएँ", mr: "प्रक्रिया" },
+    { key: "Investigations", en: "Investigations", hi: "जाँच", mr: "तपासणी" },
+    { key: "Facilities", en: "Facilities", hi: "सुविधाएँ", mr: "सुविधा" }
+  ];
+
+  const RATES = [
+    { cat: "Consultation", en: ["General consultation", "First skin or hair evaluation", "Visit"], hi: ["सामान्य परामर्श", "पहली त्वचा या बाल जाँच", "विजिट"], mr: ["सामान्य सल्लामसलत", "पहिली त्वचा किंवा केस तपासणी", "भेट"] },
+    { cat: "Consultation", en: ["Follow-up consultation", "Review visit", "Visit"], hi: ["फॉलो-अप परामर्श", "समीक्षा विजिट", "विजिट"], mr: ["फॉलो-अप सल्लामसलत", "पुनर्विचार भेट", "भेट"] },
+    { cat: "Consultation", en: ["Specialist consultation", "Detailed assessment", "Visit"], hi: ["विशेषज्ञ परामर्श", "विस्तृत मूल्यांकन", "विजिट"], mr: ["तज्ज्ञ सल्लामसलत", "सविस्तर मूल्यांकन", "भेट"] },
+    { cat: "Consultation", en: ["Emergency consultation", "Only if offered", "Visit"], hi: ["आपातकालीन परामर्श", "केवल उपलब्ध होने पर", "विजिट"], mr: ["आपत्कालीन सल्लामसलत", "उपलब्ध असल्यासच", "भेट"] },
+    { cat: "Consultation", en: ["Teleconsultation", "Only if offered", "Visit"], hi: ["टेली-परामर्श", "केवल उपलब्ध होने पर", "विजिट"], mr: ["टेली-सल्लामसलत", "उपलब्ध असल्यासच", "भेट"] },
+    { cat: "Procedures", en: ["Hair transplant", "Surgical restoration", "Graft / session"], hi: ["हेयर ट्रांसप्लांट", "सर्जिकल बहाली", "ग्राफ्ट / सत्र"], mr: ["केस प्रत्यारोपण", "शस्त्रक्रिया उपचार", "ग्राफ्ट / सत्र"] },
+    { cat: "Procedures", en: ["PRP", "Scalp session", "Session"], hi: ["PRP", "स्कैल्प सत्र", "सत्र"], mr: ["PRP", "टाळू सत्र", "सत्र"] },
+    { cat: "Procedures", en: ["Botox", "Injectable", "Unit"], hi: ["बोटॉक्स", "इंजेक्टेबल", "यूनिट"], mr: ["बोटॉक्स", "इंजेक्टेबल", "युनिट"] },
+    { cat: "Procedures", en: ["Fillers", "Injectable", "Syringe"], hi: ["फिलर्स", "इंजेक्टेबल", "सिरिंज"], mr: ["फिलर्स", "इंजेक्टेबल", "सिरिंज"] },
+    { cat: "Procedures", en: ["HIFU", "Focused ultrasound", "Area"], hi: ["HIFU", "फोकस्ड अल्ट्रासाउंड", "क्षेत्र"], mr: ["HIFU", "फोकस्ड अल्ट्रासाऊंड", "भाग"] },
+    { cat: "Procedures", en: ["Laser skin treatments", "Targeted laser care", "Session"], hi: ["त्वचा के लेज़र उपचार", "लक्षित लेज़र देखभाल", "सत्र"], mr: ["त्वचेचे लेझर उपचार", "लक्षित लेझर काळजी", "सत्र"] },
+    { cat: "Procedures", en: ["Laser hair removal", "Hair reduction", "Area"], hi: ["लेज़र से बाल हटाना", "बाल कम करने की प्रक्रिया", "क्षेत्र"], mr: ["लेझरने केस काढणे", "केस कमी करण्याची प्रक्रिया", "भाग"] },
+    { cat: "Investigations", en: ["Investigations", "Only those the clinic offers", "Test"], hi: ["जाँच", "केवल जो क्लिनिक उपलब्ध कराता है", "टेस्ट"], mr: ["तपासणी", "क्लिनिककडे उपलब्ध असलेल्या तपासण्या", "चाचणी"] },
+    { cat: "Facilities", en: ["Additional charges", "Verified charges only", "As applicable"], hi: ["अतिरिक्त शुल्क", "केवल सत्यापित शुल्क", "लागू अनुसार"], mr: ["अतिरिक्त शुल्क", "केवळ प्रमाणित शुल्क", "लागू असल्यानुसार"] }
+  ];
+
+  const RIGHTS = [
+    { en: "Information about diagnosis and treatment", hi: "निदान और उपचार की जानकारी", mr: "निदान आणि उपचारांची माहिती" },
+    { en: "Understand estimated treatment costs", hi: "उपचार का अनुमानित खर्च जानना", mr: "उपचाराचा अंदाजे खर्च जाणून घेणे" },
+    { en: "Medical records and case papers", hi: "मेडिकल रिकॉर्ड और केस पेपर", mr: "वैद्यकीय नोंदी आणि केस पेपर" },
+    { en: "Informed consent or refusal", hi: "सूचित सहमति या इनकार", mr: "माहितीपूर्ण संमती किंवा नकार" },
+    { en: "Seek a second opinion", hi: "दूसरी राय लेना", mr: "दुसरे मत घेणे" },
+    { en: "Privacy and confidentiality", hi: "निजता और गोपनीयता", mr: "खाजगीपणा आणि गोपनीयता" },
+    { en: "Dignity and respectful treatment", hi: "गरिमा और सम्मानजनक व्यवहार", mr: "सन्मान आणि आदरपूर्वक वागणूक" },
+    { en: "Emergency care within available facilities", hi: "उपलब्ध सुविधाओं में आपातकालीन देखभाल", mr: "उपलब्ध सुविधांमध्ये आपत्कालीन काळजी" },
+    { en: "Information about available services", hi: "उपलब्ध सेवाओं की जानकारी", mr: "उपलब्ध सेवांची माहिती" },
+    { en: "Raise complaints", hi: "शिकायत दर्ज करना", mr: "तक्रार नोंदवणे" },
+    { en: "Other applicable rights", hi: "अन्य लागू अधिकार", mr: "इतर लागू हक्क" }
+  ];
+
+  const GRIEVANCE_CATS = [
+    { val: "", en: "Select", hi: "चुनें", mr: "निवडा" },
+    { val: "Billing", en: "Billing", hi: "बिलिंग", mr: "बिलिंग" },
+    { val: "Service", en: "Service", hi: "सेवा", mr: "सेवा" },
+    { val: "Records", en: "Records", hi: "रिकॉर्ड", mr: "नोंदी" },
+    { val: "Other", en: "Other", hi: "अन्य", mr: "इतर" }
+  ];
+
+  const CLINIC_OPTS = [
+    { val: "Opera House", en: "Opera House", hi: "ओपेरा हाउस", mr: "ऑपेरा हाऊस" },
+    { val: "Colaba", en: "Colaba", hi: "कोलाबा", mr: "कुलाबा" }
+  ];
+
+  const ROUTE_TITLES = {
+    home: "nav_home",
+    about: "nav_about",
+    treatments: "nav_treatments",
+    doctor: "nav_doctor",
+    rates: "nav_rates",
+    rights: "nav_rights",
+    billing: "nav_billing",
+    grievance: "nav_grievance",
+    legal: "nav_policies",
+    appointment: "book_cta",
+    contact: "nav_contact"
+  };
+
+  /* State */
+  let lang = "en";
+  try {
+    const saved = localStorage.getItem("viva_lang");
+    if (saved && I18N[saved]) lang = saved;
+  } catch (_) {}
+  let selectedConcern = 0;
+  let currentRoute = "home";
+  let storyObserver = null;
+
+  const $ = s => document.querySelector(s);
+  const $$ = s => [...document.querySelectorAll(s)];
+  const t = key => (I18N[lang] && I18N[lang][key] !== undefined ? I18N[lang][key] : I18N.en[key] || key);
+
+  /* Render dynamic sections in active language */
+  function renderConcerns() {
+    $("#concernChips").innerHTML = CONCERNS.map((c, i) =>
+      `<button type="button" data-i="${i}" aria-pressed="${i === selectedConcern}">${c[lang]}</button>`
+    ).join("");
+    $("#match").innerHTML = CONCERNS[selectedConcern].ids.map(idx =>
+      `<a href="#treatments" data-open-t="${idx}">${TREATMENTS[idx][lang][0]}</a>`
+    ).join("");
+  }
+
+  function renderStory() {
+    const stage = $("#storyStage");
+    const box = $("#storyChapters");
+    if (!stage.children.length) {
+      stage.innerHTML = STORY.map((s, i) =>
+        `<img class="${i === 0 ? "on" : ""}" src="${U + s.img}" alt="" loading="${i === 0 ? "eager" : "lazy"}">`
+      ).join("");
+    }
+    box.innerHTML = STORY.map((s, i) =>
+      `<article class="chapter${i === 0 ? " on" : ""}" data-ch="${i}">
+        <img class="story__img" src="${U + s.img}" alt="" loading="lazy">
+        <h3>${s[lang][0]}</h3>
+        <p>${s[lang][1]}</p>
+      </article>`
+    ).join("");
+
+    const ch = $$(".chapter");
+    const pics = $$("#storyStage img");
+    const activate = n => {
+      ch.forEach((el, i) => el.classList.toggle("on", i === n));
+      pics.forEach((el, i) => el.classList.toggle("on", i === n));
+    };
+    if (storyObserver) storyObserver.disconnect();
+    if ("IntersectionObserver" in window) {
+      storyObserver = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) activate(+e.target.dataset.ch);
+        });
+      }, { rootMargin: "-48% 0px -38% 0px" });
+      ch.forEach(c => storyObserver.observe(c));
+    }
+  }
+
+  function renderAesthetics() {
+    $("#aestheticsLinks").innerHTML = AESTHETICS.map(a =>
+      `<a href="${S + a.slug}/" target="_blank" rel="noopener">${a[lang]}</a>`
+    ).join("");
+  }
+
+  function renderTreatments() {
+    $("#treatmentsGrid").innerHTML = TREATMENTS.map((tr, i) =>
+      `<article class="treatment-card">
+        <div class="treatment-card__img">
+          <img loading="lazy" alt="${tr[lang][0]}" src="https://images.unsplash.com/photo-${tr.ph}?auto=format&fit=crop&w=800&q=75" onerror="this.remove()">
+        </div>
+        <div class="treatment-card__body">
+          <div>
+            <h3>${tr[lang][0]}</h3>
+            <p>${tr[lang][1]}</p>
+          </div>
+          <div class="treatment-card__actions">
+            <button type="button" data-open-t="${i}">${t("details_btn")}</button>
+            <a href="#appointment" data-route="appointment">${t("book_cta")}</a>
+          </div>
+        </div>
+      </article>`
+    ).join("");
+  }
+
+  function renderSelects() {
+    const prevCat = $("#cat").value;
+    $("#cat").innerHTML = `<option value="">${t("cat_all")}</option>` +
+      CATEGORIES.map(c => `<option value="${c.key}">${c[lang]}</option>`).join("");
+    $("#cat").value = prevCat;
+
+    const prevG = $("#gCat").value;
+    $("#gCat").innerHTML = GRIEVANCE_CATS.map(c =>
+      `<option value="${c.val}">${c[lang]}</option>`
+    ).join("");
+    $("#gCat").value = prevG;
+
+    const prevClinic = $("#apptClinic").value;
+    $("#apptClinic").innerHTML = CLINIC_OPTS.map(c =>
+      `<option value="${c.val}">${c[lang]}</option>`
+    ).join("");
+    if (prevClinic) $("#apptClinic").value = prevClinic;
+
+    const prevT = $("#apptTreatment").value;
+    $("#apptTreatment").innerHTML = TREATMENTS.map((tr, i) =>
+      `<option value="${tr.en[0]}">${tr[lang][0]}</option>`
+    ).join("");
+    if (prevT) $("#apptTreatment").value = prevT;
+  }
+
+  function renderRates() {
+    const cat = $("#cat").value;
+    const q = $("#q").value.trim().toLowerCase();
+    const list = RATES.filter(r => {
+      if (cat && r.cat !== cat) return false;
+      if (!q) return true;
+      const hay = [
+        r.cat,
+        ...r.en,
+        ...r.hi,
+        ...r.mr
+      ].join(" ").toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (!list.length) {
+      $("#ratesBody").innerHTML = `<tr><td colspan="6" class="empty-row">${t("no_match")}</td></tr>`;
+      return;
+    }
+
+    const catLabel = key => {
+      const f = CATEGORIES.find(c => c.key === key);
+      return f ? f[lang] : key;
+    };
+
+    $("#ratesBody").innerHTML = list.map(r => {
+      const d = r[lang];
+      return `<tr>
+        <td data-l="${t("th_service")}"><span class="badge">${catLabel(r.cat)}</span><br>${d[0]}</td>
+        <td data-l="${t("th_desc")}">${d[1]}</td>
+        <td data-l="${t("th_rate")}">${t("rate_tbc")}</td>
+        <td data-l="${t("th_unit")}">${d[2]}</td>
+        <td data-l="${t("th_included")}">${t("tbc")}</td>
+        <td data-l="${t("th_excluded")}">${t("tbc")}</td>
+      </tr>`;
+    }).join("");
+  }
+
+  function renderRights() {
+    $("#rl").innerHTML = RIGHTS.map(r => `<li>${r[lang]}</li>`).join("");
+  }
+
+  function updateDocumentTitle() {
+    const pageKey = ROUTE_TITLES[currentRoute];
+    const pageLabel = pageKey && currentRoute !== "home" ? `${t(pageKey)} | ` : "";
+    document.title = `${pageLabel}${t("brand")}`;
+  }
+
+  function applyLanguage(newLang) {
+    if (!I18N[newLang]) return;
+    lang = newLang;
+    document.documentElement.lang = lang;
+    try { localStorage.setItem("viva_lang", lang); } catch (_) {}
+
+    $$(".lang button").forEach(btn => {
+      btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+    });
+
+    $$("[data-i18n]").forEach(el => {
+      const key = el.dataset.i18n;
+      const val = t(key);
+      if (key === "f_hours_v") {
+        el.innerHTML = val;
+      } else {
+        el.textContent = val;
+      }
+    });
+    $$("[data-i18n-placeholder]").forEach(el => el.placeholder = t(el.dataset.i18nPlaceholder));
+    $$("[data-i18n-aria]").forEach(el => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
+    $$("[data-i18n-alt]").forEach(el => el.setAttribute("alt", t(el.dataset.i18nAlt)));
+
+    renderConcerns();
+    renderStory();
+    renderAesthetics();
+    renderTreatments();
+    renderSelects();
+    renderRates();
+    renderRights();
+    updateDocumentTitle();
+
+    if ($("#gs").dataset.submitted === "1") {
+      $("#gs").textContent = t("g_demo_msg");
+    }
+  }
+
+  /* Single-file Multipage Router */
+  const VALID_PAGES = ["home", "about", "treatments", "doctor", "rates", "rights", "billing", "grievance", "legal", "appointment", "contact"];
+
+  function navigate(rawHash, scrollTop = true) {
+    let hash = (rawHash || location.hash || "#home").replace(/^#/, "").trim();
+    let subAnchor = null;
+    if (hash === "practitioners") {
+      hash = "doctor";
+      subAnchor = "practitioners-anchor";
+    }
+    const route = VALID_PAGES.includes(hash) ? hash : "home";
+    currentRoute = route;
+
+    $$(".page").forEach(p => {
+      p.classList.toggle("active", p.dataset.page === route);
+    });
+
+    $$("header .nav-links a[data-route], .bar a[data-route]").forEach(a => {
+      if (a.dataset.route === route) {
+        a.setAttribute("aria-current", "page");
+      } else {
+        a.removeAttribute("aria-current");
+      }
+    });
+
+    updateDocumentTitle();
+    setMenu(false);
+
+    if (subAnchor) {
+      const target = document.getElementById(subAnchor);
+      if (target) setTimeout(() => target.scrollIntoView({ behavior: "smooth" }), 50);
+    } else if (scrollTop) {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }
+
+  /* Mobile menu drawer */
+  const nav = $("#navLinks");
+  const menuBtn = $("#menu");
+  const backdrop = $("#menuBackdrop");
+
+  function setMenu(open) {
+    nav.classList.toggle("open", open);
+    backdrop.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+  backdrop.addEventListener("click", () => setMenu(false));
+  addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+  addEventListener("resize", () => { if (innerWidth > 1180) setMenu(false); });
+
+  /* Language buttons (synced across header + inline compliance banners) */
+  document.addEventListener("click", e => {
+    const langBtn = e.target.closest(".lang button[data-lang]");
+    if (langBtn) {
+      applyLanguage(langBtn.dataset.lang);
+      return;
+    }
+
+    const chipBtn = e.target.closest("#concernChips button");
+    if (chipBtn) {
+      selectedConcern = +chipBtn.dataset.i;
+      renderConcerns();
+      return;
+    }
+
+    const dlgTrigger = e.target.closest("[data-open-t]");
+    if (dlgTrigger) {
+      e.preventDefault();
+      const idx = +dlgTrigger.dataset.openT;
+      $("#dlgTitle").textContent = TREATMENTS[idx][lang][0];
+      $("#dlgBody").textContent = TREATMENTS[idx][lang][1];
+      $("#dlg").showModal();
+      return;
+    }
+
+    const scrollLink = e.target.closest("a[data-scroll]");
+    if (scrollLink) {
+      e.preventDefault();
+      const el = document.getElementById(scrollLink.dataset.scroll);
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+
+    const routeLink = e.target.closest("a[data-route]");
+    if (routeLink) {
+      const targetHash = "#" + routeLink.dataset.route;
+      if ($("#dlg").open) $("#dlg").close();
+      if (location.hash !== targetHash) {
+        history.pushState(null, "", targetHash);
+      }
+      e.preventDefault();
+      navigate(targetHash, true);
+    }
+  });
+
+  $("#dlgClose").addEventListener("click", () => $("#dlg").close());
+  $("#dlg").addEventListener("click", e => {
+    if (e.target === $("#dlg")) $("#dlg").close();
+  });
+
+  /* Rate filters & print */
+  $("#cat").addEventListener("change", renderRates);
+  $("#q").addEventListener("input", renderRates);
+  $$(".print").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.body.dataset.p = btn.dataset.p;
+      window.print();
+    });
+  });
+
+  /* Forms */
+  $("#book").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const headers = {
+      en: "Appointment request",
+      hi: "अपॉइंटमेंट अनुरोध",
+      mr: "अपॉइंटमेंट विनंती"
+    };
+    const clinicLabel = CLINIC_OPTS.find(c => c.val === f.get("c"))?.[lang] || f.get("c");
+    const trObj = TREATMENTS.find(tr => tr.en[0] === f.get("t"));
+    const trLabel = trObj ? trObj[lang][0] : f.get("t");
+    const msg = `${headers[lang]}\n${t("f_name")}: ${f.get("n")}\n${t("f_clinic")}: ${clinicLabel}\n${t("f_treatment")}: ${trLabel}\n${t("f_date")}: ${f.get("d")}\n${t("f_time")}: ${f.get("h")}\n${t("f_mobile")}: ${f.get("m")}\n${t("f_email")}: ${f.get("e") || "-"}`;
+    window.open("https://wa.me/919324589084?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  });
+
+  $("#gf").addEventListener("submit", e => {
+    e.preventDefault();
+    $("#gs").dataset.submitted = "1";
+    $("#gs").textContent = t("g_demo_msg");
+  });
+
+  /* Subtle sticky header shadow + hero parallax on desktop */
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  addEventListener("scroll", () => {
+    $("#siteHeader").classList.toggle("solid", scrollY > 18);
+    if (!calm && currentRoute === "home" && innerWidth > 860 && scrollY < 900) {
+      const heroImg = $(".hero__media img");
+      if (heroImg) heroImg.style.transform = `translateY(${scrollY * 0.06}px) scale(1.06)`;
+    }
+  }, { passive: true });
+
+  addEventListener("hashchange", () => navigate(location.hash, true));
+
+  /* Initialize */
+  applyLanguage(lang);
+  navigate(location.hash || "#home", false);
 })();
 </script>
-<style>.nav-links{display:flex}@media(max-width:860px){header .container{flex-direction:column;gap:.25rem;padding-block:.5rem}.nav-links{gap:1rem;max-width:90vw;overflow-x:auto;white-space:nowrap}.stage{top:100px}}</style>
-<style>
-:root{--ivory:#F8F6F1;--beige:#EAE4DA;--charcoal:#242522;--charcoal-soft:#4A4B46;--champagne:#C5A477;--champagne-dark:#7A5F36}
-.strip{background:var(--charcoal);color:#fff;text-align:center;font-size:.8rem;padding:.4rem 1rem}
-header{transition:background .4s}header:not(.solid){background:transparent;border-color:transparent}
-.actions{display:flex;gap:.6rem;align-items:center}.lang{display:flex}.lang button{padding:.6rem .35rem;font-size:.8rem}.lang [aria-pressed=true]{border-bottom:2px solid var(--champagne-dark)}
-#menu{display:none;min-height:44px}
-.treatment-card__img{display:block;aspect-ratio:16/10;overflow:hidden;background:var(--beige)}.treatment-card__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.treatment-card:hover img{transform:scale(1.05)}
-.treatment-card button{text-decoration:underline;margin-right:1rem}
-dialog{margin:auto;max-width:520px;width:92%;padding:2rem;border:1px solid var(--border);background:var(--ivory)}dialog::backdrop{background:#000a}dialog[open]{animation:rise .4s}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.9rem}th,td{text-align:left;padding:.7rem;border-bottom:1px solid var(--border);vertical-align:top}
-.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}.tools>*{width:auto}
-dl{margin-bottom:1.5rem}dt{font-weight:600;margin-top:.6rem}ul,ol{padding-left:1.4rem}li{padding:.4rem 0}ol{margin-bottom:1.5rem}
-textarea{font:inherit;padding:.8rem;border:1px solid var(--border)}.check{display:flex;gap:.6rem;align-items:flex-start}.check input{width:auto;margin-top:.4rem}
-summary{cursor:pointer;font-size:1.3rem;padding:1rem 0;border-bottom:1px solid var(--border)}details p{padding:1rem 0;animation:rise .4s}
-iframe{width:100%;height:220px;border:0;margin:.5rem 0}
-.bar{display:none}.in{animation:rise .8s both}
-@media(max-width:1240px){.nav-links{display:none}#menu{display:block}.nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;width:100%;max-width:none;background:var(--ivory);padding:1rem 1.5rem;animation:rise .3s}.nav-links a{display:block;padding:.5rem 0}}
-@media(max-width:860px){header .container{flex-direction:column}.actions .book{display:none}thead{display:none}tr,td{display:block}tr{border-bottom:2px solid var(--charcoal)}td::before{content:attr(data-l) ": ";font-weight:600}
-body{padding-bottom:64px}.bar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;z-index:20;background:var(--ivory);border-top:1px solid var(--border);text-align:center}.bar a{padding:1.1rem 0;font-size:.8rem}}
-@media print{body>*:not(main),main>section{display:none!important}body[data-p=rates] #rates,body[data-p=rights] #rights{display:block!important}.tools,.print{display:none}}
-</style><nav class="bar" aria-label="Quick actions"><a href="#home">Home</a><a href="#treatments">Treatments</a><a href="tel:+919324589084">Call</a><a href="#appointment">Book</a></nav>
-<dialog id="dlg"><h3></h3><p></p><p>Suitability, sessions and charges are decided after an in-person consultation.</p><a class="btn btn--primary" href="#appointment">Book Appointment</a> <form method="dialog" style="display:inline"><button class="btn">Close</button></form></dialog>
-<script>
-const translations={"Home": "होम|मुखपृष्ठ", "About": "परिचय|आमच्याबद्दल", "Treatments": "उपचार|उपचार", "Doctor": "डॉक्टर|डॉक्टर", "Rate List": "दर सूची|दरपत्रक", "Patient Rights": "रोगी अधिकार|रुग्ण हक्क", "Contact": "संपर्क|संपर्क", "Book Appointment": "अपॉइंटमेंट लें|अपॉइंटमेंट घ्या", "Menu": "मेनू|मेनू", "Where skin science meets aesthetic care.": "जहाँ त्वचा विज्ञान और सौंदर्य देखभाल मिलते हैं।|जिथे त्वचाविज्ञान आणि सौंदर्यसेवा एकत्र येतात.", "Book a Consultation": "परामर्श बुक करें|सल्ल्यासाठी वेळ घ्या", "Explore Treatments": "उपचार देखें|उपचार पाहा", "Care that begins by listening": "देखभाल, जो सुनने से शुरू होती है|ऐकून घेण्यापासून सुरू होणारी काळजी", "Where Aesthetics Meet You": "सौंदर्य देखभाल, आपके लिए|सौंदर्यसेवा, तुमच्यासाठी", "Hair transplant": "हेयर ट्रांसप्लांट|केस प्रत्यारोपण", "PRP hair treatment": "बालों के लिए PRP उपचार|केसांसाठी PRP उपचार", "Botox and fillers": "बोटॉक्स और फिलर्स|बोटॉक्स आणि फिलर्स", "Laser skin treatments": "त्वचा के लेज़र उपचार|त्वचेचे लेझर उपचार", "Laser hair removal": "लेज़र से बाल हटाना|लेझरने केस काढणे", "Dermatology": "त्वचा रोग चिकित्सा|त्वचारोग चिकित्सा", "Skin Treatments": "त्वचा उपचार|त्वचा उपचार", "Details": "विवरण|तपशील", "Rate List & Charges": "दर सूची और शुल्क|दरपत्रक आणि शुल्क", "Please confirm the applicable charges with the clinic before your appointment.": "अपॉइंटमेंट से पहले कृपया क्लिनिक से लागू शुल्क की पुष्टि करें।|अपॉइंटमेंटपूर्वी कृपया क्लिनिककडून लागू शुल्काची खात्री करा.", "Rate to be confirmed by clinic.": "दर की पुष्टि क्लिनिक करेगा।|दराची पुष्टी क्लिनिक करेल.", "To be confirmed by clinic": "क्लिनिक द्वारा पुष्टि बाकी|क्लिनिककडून पुष्टी बाकी", "Service": "सेवा|सेवा", "Description": "विवरण|वर्णन", "Rate": "दर|दर", "Unit": "इकाई|एकक", "Included": "शामिल|समाविष्ट", "Excluded": "शामिल नहीं|समाविष्ट नाही", "Download PDF": "PDF डाउनलोड करें|PDF डाउनलोड करा", "Print": "प्रिंट करें|प्रिंट करा", "Practitioners & Registration": "चिकित्सक और पंजीकरण|डॉक्टर आणि नोंदणी", "Qualifications": "योग्यता|पात्रता", "Speciality": "विशेषज्ञता|विशेषज्ञता", "Registration number": "पंजीकरण संख्या|नोंदणी क्रमांक", "Medical council": "मेडिकल काउंसिल|वैद्यकीय परिषद", "Billing & Emergency": "बिलिंग और आपातकाल|बिलिंग आणि आपत्काल", "Grievance & Complaints": "शिकायत निवारण|तक्रार निवारण", "Policies": "नीतियाँ|धोरणे", "Book an appointment": "अपॉइंटमेंट बुक करें|अपॉइंटमेंट बुक करा", "Visit us": "हमसे मिलें|आम्हाला भेट द्या", "Your name": "आपका नाम|तुमचे नाव", "Mobile number": "मोबाइल नंबर|मोबाईल क्रमांक", "Email (optional)": "ईमेल (वैकल्पिक)|ईमेल (ऐच्छिक)", "Clinic": "क्लिनिक|क्लिनिक", "Treatment": "उपचार|उपचार", "Preferred date": "पसंदीदा तारीख|पसंतीची तारीख", "Preferred time": "पसंदीदा समय|पसंतीची वेळ", "Continue on WhatsApp": "WhatsApp पर आगे बढ़ें|WhatsApp वर पुढे जा", "Information about diagnosis and treatment": "निदान और उपचार की जानकारी|निदान आणि उपचारांची माहिती", "Understand estimated treatment costs": "उपचार का अनुमानित खर्च जानना|उपचाराचा अंदाजे खर्च जाणून घेणे", "Medical records and case papers": "मेडिकल रिकॉर्ड और केस पेपर|वैद्यकीय नोंदी आणि केस पेपर", "Informed consent or refusal": "सूचित सहमति या इनकार|माहितीपूर्ण संमती किंवा नकार", "Seek a second opinion": "दूसरी राय लेना|दुसरे मत घेणे", "Privacy and confidentiality": "निजता और गोपनीयता|खाजगीपणा आणि गोपनीयता", "Dignity and respectful treatment": "गरिमा और सम्मानजनक व्यवहार|सन्मान आणि आदरपूर्वक वागणूक", "Emergency care within available facilities": "उपलब्ध सुविधाओं में आपातकालीन देखभाल|उपलब्ध सुविधांमध्ये आपत्कालीन काळजी", "Information about available services": "उपलब्ध सेवाओं की जानकारी|उपलब्ध सेवांची माहिती", "Raise complaints": "शिकायत दर्ज करना|तक्रार नोंदवणे", "Other applicable rights": "अन्य लागू अधिकार|इतर लागू हक्क"},rateList=[["Consultation", "General consultation", "First skin or hair evaluation", "Visit"], ["Consultation", "Follow-up consultation", "Review visit", "Visit"], ["Consultation", "Specialist consultation", "Detailed assessment", "Visit"], ["Consultation", "Emergency consultation", "Only if offered", "Visit"], ["Consultation", "Teleconsultation", "Only if offered", "Visit"], ["Procedures", "Hair transplant", "Surgical restoration", "Graft / session"], ["Procedures", "PRP", "Scalp session", "Session"], ["Procedures", "Botox", "Injectable", "Unit"], ["Procedures", "Fillers", "Injectable", "Syringe"], ["Procedures", "HIFU", "Focused ultrasound", "Area"], ["Procedures", "Laser skin treatments", "Targeted laser care", "Session"], ["Procedures", "Laser hair removal", "Hair reduction", "Area"], ["Investigations", "Investigations", "Only those the clinic offers", "Test"], ["Facilities", "Additional charges", "Verified charges only", "As applicable"]],patientRights=["Information about diagnosis and treatment", "Understand estimated treatment costs", "Medical records and case papers", "Informed consent or refusal", "Seek a second opinion", "Privacy and confidentiality", "Dignity and respectful treatment", "Emergency care within available facilities", "Information about available services", "Raise complaints", "Other applicable rights"];
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const PH=["1584515933487-779824d29309","1576091160550-2173dba999ef","1570172619644-dfd03ed5d881","1519823551278-64ac92734fb1","1556228578-0d85b1a4d571","1512290923902-8a9f81dc236c","1579684385127-1ef15d508118","1598440947619-2c35fc9aa908","1540555700478-4be289fbecef"];
-$$(".treatment-card").forEach((c,i)=>{
-c.insertAdjacentHTML("afterbegin",`<div class="treatment-card__img"><img loading="lazy" alt="Illustrative photograph" src="https://images.unsplash.com/photo-${PH[i]}?auto=format&fit=crop&w=800&q=75" onerror="this.remove()"></div>`);
-c.lastElementChild.insertAdjacentHTML("beforeend",'<button>Details</button><a href="#appointment">Book Appointment</a>');
-c.querySelector("button").onclick=()=>{$("#dlg h3").textContent=c.querySelector("h3").textContent;$("#dlg p").textContent=c.querySelector("p").textContent;$("#dlg").showModal()};
-});
-$("#dlg a").onclick=()=>$("#dlg").close();
-$("#rl").innerHTML=patientRights.map(r=>`<li>${r}</li>`).join("");
-let lang=0;const orig=new WeakMap();
-const translate=()=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!orig.has(n))orig.set(n,n.data);const o=orig.get(n),k=o.trim(),t=translations[k];n.data=lang&&t?o.replace(k,t.split("|")[lang-1]):o}
-$$("td[data-h]").forEach(d=>{const t=translations[d.dataset.h];d.dataset.l=lang&&t?t.split("|")[lang-1]:d.dataset.h})};
-const render=()=>{const c=$("#cat").value,q=$("#q").value.toLowerCase(),H=["Service","Description","Rate","Unit","Included","Excluded"],x="To be confirmed by clinic";
-const list=rateList.filter(r=>(!c||r[0]===c)&&(r[1]+r[2]).toLowerCase().includes(q));
-$("#rates tbody").innerHTML=list.map(r=>"<tr>"+[r[1],r[2],"Rate to be confirmed by clinic.",r[3],x,x].map((v,i)=>`<td data-h="${H[i]}">${v}</td>`).join("")+"</tr>").join("")||'<tr><td colspan="6">No matching service.</td></tr>';translate()};
-$("#cat").onchange=$("#q").oninput=render;
-$$(".lang button").forEach(b=>b.onclick=()=>{lang=+b.dataset.l;document.documentElement.lang=["en","hi","mr"][lang];$$(".lang button").forEach(a=>a.setAttribute("aria-pressed",a===b));translate()});
-render();
-$$(".print").forEach(b=>b.onclick=()=>{document.body.dataset.p=b.dataset.p;print()});
-const nav=$(".nav-links"),menu=$("#menu");
-const set=o=>{nav.classList.toggle("open",o);menu.setAttribute("aria-expanded",o)};
-menu.onclick=()=>set(!nav.classList.contains("open"));nav.onclick=()=>set(false);addEventListener("keydown",e=>e.key==="Escape"&&set(false));
-$("#gf").onsubmit=e=>{e.preventDefault();$("#gs").textContent="Demo only: your details passed validation. Nothing was sent or saved. Please call the clinic to complain."};
-const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
-addEventListener("scroll",()=>{$("header").classList.toggle("solid",scrollY>30);if(!calm&&scrollY<900)$(".hero__media img").style.transform=`translateY(${scrollY*.08}px) scale(1.08)`},{passive:true});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}));
-$$(".section-title").forEach(t=>io.observe(t));
-</script><style>.hero__media{overflow:hidden}</style>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Jost:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--ivory:#FBFAF6;--beige:#D8E7E0;--charcoal:#10362F;--charcoal-soft:#3F5B55;--champagne:#EDA73C;--champagne-dark:#7A2E3A;--border:rgba(16,54,47,.18);--font-serif:'Bodoni Moda','Noto Sans Devanagari',serif;--font-sans:'Jost','Noto Sans Devanagari',sans-serif}
-h1,h2,h3,h4{font-weight:400;letter-spacing:-.01em;overflow-wrap:break-word}
-.strip{background:var(--champagne-dark)}
-header,header:not(.solid){background:var(--ivory);border-bottom:3px double var(--charcoal)}
-.btn{border-radius:0;min-height:48px;box-shadow:4px 4px 0 var(--champagne);transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--champagne)}
-.hero{background:var(--charcoal);color:#FBFAF6;min-height:86vh;align-items:center}
-.hero .btn{border-color:#FBFAF6;margin:0 .5rem .8rem 0}.hero .btn--primary{background:var(--champagne);border-color:var(--champagne);color:var(--charcoal);box-shadow:none}
-.hero__title{font-size:clamp(2.5rem,5.6vw,5.4rem)}
-.hero__media{justify-self:center;width:min(86%,520px);height:min(72vh,660px);margin:2.5rem 0;border-radius:999px 999px 0 0;outline:1px solid var(--champagne);outline-offset:12px;background:#1d4a42}
-.section{border:0}.section--white{background:var(--beige)}
-.section-title{color:var(--charcoal)}
-.section-title::after{content:"";display:block;width:96px;height:11px;margin-top:1rem;border-top:3px solid var(--champagne);border-bottom:1px solid var(--champagne)}
-.results .section-title{color:#FBFAF6}
-.stage{border-radius:999px 999px 0 0}
-.treatments-grid{grid-template-columns:repeat(3,1fr);gap:3rem 1.5rem;margin-top:2rem}
-.treatment-card{border:0}.treatment-card__img{border-radius:999px 999px 0 0;aspect-ratio:4/5}
-.treatment-card__body{text-align:center;padding:1.25rem .25rem}
-#concern{background:var(--champagne-dark);color:#FBFAF6}#concern .section-title{color:#FBFAF6}
-.chips{display:flex;flex-wrap:wrap;gap:.7rem;margin:2rem 0}.chips button{min-height:48px;padding:.6rem 1.3rem;border:1px solid #FBFAF6;border-radius:99px}.chips [aria-pressed=true]{background:var(--champagne);border-color:var(--champagne);color:var(--charcoal)}
-#match{display:flex;flex-wrap:wrap;gap:1rem}#match a{display:block;padding:1rem 1.5rem;background:#FBFAF6;color:var(--charcoal);font:400 1.4rem var(--font-serif);animation:rise .4s both}
-input,select,textarea{min-height:48px;font-size:16px;border-radius:0;min-width:0;max-width:100%}.check input{min-height:0;width:20px;height:20px}
-form>*{min-width:0}
-@media(max-width:1024px){.treatments-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:860px){
-.strip{font-size:.72rem}
-header .container{flex-direction:row;min-height:64px;gap:.5rem;padding-inline:1rem}.brand{font-size:1.05rem;white-space:normal;line-height:1.15}.actions{gap:.3rem}.lang button{min-height:44px;padding:0 .25rem}#menu{padding:0 .3rem;font-weight:600}
-.hero{min-height:0}.hero__media{order:-1;height:52svh;margin:2rem 0 0}.hero>div:first-child{padding:2rem 1.25rem 3rem}
-.section{padding:3.5rem 0}.section-title{font-size:2.1rem}
-.stage{top:66px;height:34svh;border-radius:999px 999px 0 0}
-.treatments-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;padding-bottom:1rem}.treatment-card{flex:0 0 78%;scroll-snap-align:center}
-.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.5rem}.chips button{white-space:nowrap}
-.tools>*{width:100%}.months button{flex:1 0 33%}
-.bar{padding-bottom:env(safe-area-inset-bottom)}.bar a:last-child{background:var(--champagne);font-weight:600}
-}
-</style>
-<script>
-(()=>{
-const C=[["Hair fall or thinning","बाल झड़ना या पतले होना|केस गळणे किंवा विरळ होणे",[0,1]],["Marks and pigmentation","दाग और पिगमेंटेशन|डाग आणि पिगमेंटेशन",[4,7]],["Lines and firmness","झुर्रियाँ और कसाव|सुरकुत्या आणि घट्टपणा",[2,3]],["Unwanted hair","अनचाहे बाल|नको असलेले केस",[5]],["A skin condition","त्वचा की समस्या|त्वचेची समस्या",[6]]];
-Object.assign(translations,{"What brings you in?":"आप किस लिए आना चाहते हैं?|तुम्हाला कशासाठी यायचे आहे?"},Object.fromEntries(C.map(c=>[c[0],c[1]])));
-const cards=[...document.querySelectorAll(".treatment-card")];
-document.getElementById("story").insertAdjacentHTML("beforebegin",`<section class="section" id="concern"><div class="container"><h2 class="section-title">What brings you in?</h2><p>Pick a concern to see related treatments. This is a guide to the page, not a diagnosis.</p><div class="chips">${C.map((c,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${c[0]}</button>`).join("")}</div><div id="match" aria-live="polite"></div></div></section>`);
-const chips=[...document.querySelectorAll(".chips button")],box=document.getElementById("match");
-const pick=i=>{chips.forEach((b,j)=>b.setAttribute("aria-pressed",i===j));
-box.innerHTML=C[i][2].map(n=>`<a href="#treatments" data-n="${n}">${cards[n].querySelector("h3").textContent}</a>`).join("")};
-chips.forEach((b,i)=>b.onclick=()=>pick(i));
-box.onclick=e=>{const a=e.target.closest("a");if(!a)return;e.preventDefault();cards[a.dataset.n].querySelector("button").click()};
-pick(0);
-})();
-</script>
-<style>
-.lang{border:2px solid var(--champagne-dark);border-radius:99px;padding:2px;background:#fff}
-.lang button,.lang [aria-pressed=true]{border:0;border-radius:99px;min-height:36px;padding:0 .65rem;font-weight:600}
-.lang [aria-pressed=true]{background:var(--champagne-dark);color:#fff}
-#menu{width:46px;height:46px;background:var(--charcoal);border-radius:50%;flex:none;place-content:center;gap:5px;padding:0}
-#menu i{display:block;width:20px;height:2px;background:#FBFAF6;transition:transform .3s,opacity .2s}
-#menu i:nth-child(2){width:14px;background:var(--champagne)}
-#menu[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
-#menu[aria-expanded=true] i:nth-child(2){opacity:0}
-#menu[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-@media(max-width:1240px){#menu{display:grid}.nav-links.open{background:var(--charcoal);color:#FBFAF6;gap:0;max-height:75svh;overflow-y:auto}.nav-links.open a{font:400 1.6rem var(--font-serif);padding:.8rem 0;border-bottom:1px solid #ffffff26}}
-.story__img{display:none}
-footer{background:var(--charcoal);color:#E7EFEB;padding:0 0 2rem;border-top:6px solid var(--champagne)}
-.f-cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:2.5rem 0;border-bottom:3px double #ffffff40;font:400 1.8rem var(--font-serif)}
-.f-cta .btn{font:600 1rem var(--font-sans);box-shadow:none}
-.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.5rem;padding:3rem 0}
-.f-brand{font:500 2.6rem/1 var(--font-serif);margin-bottom:1rem}.f-brand span{display:block;font:500 1rem var(--font-sans);color:var(--champagne)}
-footer h2{font:400 1.35rem var(--font-serif);color:var(--champagne);margin:0 0 .8rem}footer h2~h2{margin-top:1.5rem}
-footer ul{list-style:none;padding:0}footer li{padding:0}footer li a{display:block;padding:.45rem 0}footer p{margin-bottom:.8rem}
-footer a:hover{color:var(--champagne)}
-.f-soc,.f-end{display:flex;flex-wrap:wrap;gap:.6rem}.f-soc a{border:1px solid #ffffff55;padding:.6rem 1rem;border-radius:99px}
-.f-end{gap:1.5rem;padding:1.25rem 0;border-top:1px solid #ffffff30}.f-note{font-size:.82rem;opacity:.75}
-@media(max-width:1000px){.f-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:860px){
-.stage{display:none}.chapter{min-height:0;opacity:1;padding:1.5rem 0}
-.story__img{display:block;width:100%;height:auto;margin-bottom:1.25rem;border-radius:8px}
-.hero__media{height:auto;width:calc(100% - 2rem);border-radius:8px;outline:0;margin-top:1rem;background:none}
-.hero__media img{height:auto;transform:none!important}
-.photo,#aesthetics img{height:auto!important;max-height:none!important;object-fit:contain;border-radius:8px}
-}
-@media(max-width:600px){.f-grid{grid-template-columns:1fr}.f-cta{font-size:1.5rem}.f-cta .btn{width:100%;text-align:center}.brand{font-size:.95rem}}
-@media(max-width:359px){.brand{font-size:.8rem}.lang button{padding:0 .3rem;font-size:.72rem}#menu{width:40px;height:40px}}
-</style>
-<script>
-document.querySelectorAll(".chapter").forEach((c,i)=>{const m=document.querySelectorAll(".stage img")[i].cloneNode();m.className="story__img";m.loading="lazy";c.prepend(m)});
-Object.assign(translations,{"Quick Links":"त्वरित लिंक|झटपट लिंक","Working Hours":"कार्य समय|कामकाजाची वेळ","Phone Number":"फ़ोन नंबर|फोन नंबर","Address":"पता|पत्ता"});
-</script>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--font-serif:'Source Serif 4','Noto Sans Devanagari',Georgia,serif;--font-sans:'Inter','Noto Sans Devanagari',Arial,sans-serif}
-body{font-size:1.0625rem;line-height:1.7}
-h1,h2,h3,h4,footer h2,.f-brand,.f-cta{font-weight:600;letter-spacing:0}
-table,footer .f-note{font-size:.95rem}
-footer{color:#fff}.f-note{opacity:.9}
-</style>
 </body>
 </html>
